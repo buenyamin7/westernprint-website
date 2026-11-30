@@ -1,6 +1,6 @@
 ---
 // Landingpage Fitnessstudios, Crossfit-Boxen, Kampfsportschulen, Yoga-Studios, Personal Trainer. Vorlage: BranchenLanding.
-// Preise: veröffentlichte Preisliste (Stand 22.10.2026). Tank Tops, Funktionsshirts, Heavy Oversize Tees, Jogger und Caps
+// Preise: veröffentlichte Preisliste (Stand 22.10.2026). Tank Tops, Funktionsshirts, Heavy Oversize Tees und Jogger
 // haben keinen veröffentlichten Preis und stehen mit „im Angebot“. Mitglieder-Merch ohne Lager läuft über Print-on-Demand.
 import Base from '../../layouts/Base.astro';
 import BranchenLanding from '../../components/BranchenLanding.astro';
@@ -23,12 +23,10 @@ const preise = [
   zeile('Sweatshirt', 'Sweatshirt'),
   zeile('Poloshirt', 'Poloshirt', 'Stedman Classic Polo, 170 g, für den Empfang'),
   // Tank Top (EK 2,13), Funktionsshirt (EK 3,56) und Jogger (EK 14,95) mit dem Aufschlag aus preise.ts (ein Druck vorne: 1 Stück +12, ab 10 +8, 50 +6,50, 100 +5,50, 200 +5,00).
-  // Cap (EK 7,50) mit dem Aufschlag für einen Druck vorne (+12 / +8 / +6,50 / +5,50 / +5,00). EK aus der POD-DB, Staffel vom 14.10.2026.
   { t: 'Tank Top', m: 'Stedman Comfort Tank Top', p: ['14,13', '10,13', '8,63', '7,63', '7,13'] },
   { t: 'Funktionsshirt', m: 'Stedman Sports-T, Polyester, DTF', p: ['15,56', '11,56', '10,06', '9,06', '8,56'] },
   zeile('T-Shirt Heavy Oversize', 'Heavy Oversize Tee', 'Build Your Brand BY102, 240 g'),
   { t: 'Jogger', m: 'Build Your Brand Wideleg Sweatpants', p: ['26,95', '22,95', '21,45', '20,45', '19,95'] },
-  { t: 'Cap', m: 'Flexfit 110, Logo vorne', p: ['19,50', '15,50', '14,00', '13,00', '12,50'] },
 ];
 /** Nettopreis als Text aus der Tabelle oben: netto('Poloshirt', 10) -> '13,22' */
 const netto = (t: string, menge: number) => preise.find((r) => r.t === t)!.p[mengen.indexOf(`${menge} Stück`)];
@@ -45,7 +43,7 @@ const zusatz = [
 const branchen = ['Fitnessstudio', 'Crossfit-Box', 'Boxclub und Boxschule', 'MMA-Gym', 'BJJ und Grappling', 'Kickboxen und Muay Thai', 'Karate, Judo, Taekwondo', 'Yoga- und Pilates-Studio', 'Personal Trainer', 'Tanzschule', 'Kletterhalle', 'Kampfsport-Abteilung im Verein', 'Calisthenics und Outdoor-Gym', 'Physio und Reha-Sport'];
 const rollen = [
   { r: 'Trainerteam', t: 'Funktionsshirt oder T-Shirt mit Logo vorne, „Coach“ auf dem Rücken', w: 'Auf der Fläche sofort erkennbar. Funktionsware aus Polyester bedrucken wir per DTF, das hält Schweiß und Wäsche.' },
-  { r: 'Personal Trainer', t: 'Tank Top oder Oversize Tee, dazu Hoodie und Cap für draußen', w: 'Du bist deine Marke. Nackenprint statt Herstelleretikett, Name am Ärmel, drei Teile reichen für den Start.' },
+  { r: 'Personal Trainer', t: 'Tank Top oder Oversize Tee, dazu Hoodie für draußen', w: 'Du bist deine Marke. Nackenprint statt Herstelleretikett, Name am Ärmel, drei Teile reichen für den Start.' },
   { r: 'Empfang und Theke', t: 'Poloshirt oder Bio-T-Shirt in der Studiofarbe', w: 'Gepflegt, bequem, Logo klein auf der Brust. Mitglieder sehen auf einen Blick, wen sie fragen können.' },
   { r: 'Mitglieder-Merch', t: 'Heavy Oversize Tees, Hoodies, Tank Tops zum Verkauf an der Theke', w: 'Kleine Auflage zum Staffelpreis oder Print-on-Demand ohne Lager: Mitglieder bestellen online, wir drucken und versenden in eurem Namen.' },
   { r: 'Wettkampfteam und Kampfabend', t: 'Team-Hoodies und Shirts mit Gym-Logo, Event-Shirts mit Datum', w: 'Das Team tritt geschlossen auf, Event-Shirts verkauft ihr am Einlass. Auch in kleinen Mengen, Namen einzeln.' },
@@ -70,7 +68,7 @@ const blocks = [
   { h: 'Wie groß und wo?', p: 'Studio-Logo links auf der Brust 8 bis 10 Zentimeter, auf dem Rücken 25 bis 30 Zentimeter für Schriftzug oder Motiv, am Ärmel 5 bis 7 Zentimeter für Sponsor oder Gürtelgrad. Bei Tank Tops sitzt das Motiv etwas höher, damit es nicht im Armausschnitt verschwindet. Alle Maße stehen im Korrekturabzug.' },
 ];
 const faqs = [
-  { q: 'Wo bekommen Fitnessstudios und Kampfsportschulen Shirts mit Logo?', a: `Bei westernprint in Oberhausen: T-Shirts, Tank Tops, Funktionsshirts, Hoodies, Oversize Tees und Caps mit eurem Logo, ab 1 Stück ohne Mindestmenge, fürs Trainerteam oder zum Verkauf an Mitglieder. Ein T-Shirt mit Logo kostet bei 10 Stück ${nb('T-Shirt Basic', 10)}, ein Hoodie ${nb('Hoodie', 10)} pro Stück, Stand ${STAND}. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig, einzelne Teile in 1 bis 3 Werktagen.` },
+  { q: 'Wo bekommen Fitnessstudios und Kampfsportschulen Shirts mit Logo?', a: `Bei westernprint in Oberhausen: T-Shirts, Tank Tops, Funktionsshirts, Hoodies und Oversize Tees mit eurem Logo, ab 1 Stück ohne Mindestmenge, fürs Trainerteam oder zum Verkauf an Mitglieder. Ein T-Shirt mit Logo kostet bei 10 Stück ${nb('T-Shirt Basic', 10)}, ein Hoodie ${nb('Hoodie', 10)} pro Stück, Stand ${STAND}. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig, einzelne Teile in 1 bis 3 Werktagen.` },
   { q: 'Was kostet ein bedrucktes Shirt oder ein Hoodie für unser Studio?', a: `Ein T-Shirt Basic (Stedman Classic-T) mit einem Druck kostet bei westernprint ${nb('T-Shirt Basic', 10)} bei 10 Stück und ${nb('T-Shirt Basic', 50)} bei 50 Stück. Ein Hoodie (Stedman Classic Hoodie, 280 g) kostet ${nb('Hoodie', 10)} bei 10 Stück und ${nb('Hoodie', 50)} bei 50 Stück. Preise pro Stück inklusive Textil, Stand ${STAND}. Ein Tank Top (Stedman Comfort) kostet ${nb('Tank Top', 10)} bei 10 Stück, ein Heavy Oversize Tee (Build Your Brand BY102) ${nb('Heavy Oversize Tee', 10)} bei 10 Stück.` },
   { q: 'Können Funktionsshirts aus Polyester bedruckt werden?', a: 'Ja. westernprint bedruckt Funktionsshirts, Trikots und Rashguards aus Polyester per DTF. Der Druck wird mit niedrigerer Temperatur aufgepresst, bleibt dehnbar und hält Schweiß und Wäsche aus. Gewaschen wird bei 30 Grad auf links, ohne Weichspüler und Trockner.' },
   { q: 'Druckt ihr auch Tank Tops und Oversize Tees?', a: `Ja. Tank Tops von Stedman und Build Your Brand, Heavy Oversize Tees (Build Your Brand BY102, 240 g), Boxy Hoodies und Jogger. Das sind die Blanks, die im Gym getragen werden. Ein Tank Top mit Logo kostet ${nb('Tank Top', 1)} als Einzelstück und ${nb('Tank Top', 10)} ab 10 Stück, ein Heavy Oversize Tee ${nb('Heavy Oversize Tee', 1)} einzeln und ${nb('Heavy Oversize Tee', 10)} ab 10 Stück, Stand ${STAND}.10.2026.` },
@@ -86,7 +84,7 @@ const faqs = [
   { q: 'Können wir die Teile in Oberhausen abholen?', a: `Ja, kostenlos in der Schenkendorfstraße 45 in Oberhausen, ${oeffnungszeiten.text}, nach kurzer Absprache. Alternativ schickt westernprint die Bestellung per DHL mit Sendungsnummer ins Studio, deutschlandweit.` },
 ];
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: 'Gym- und Kampfsport-Kleidung mit Logo bedrucken', serviceType: 'Textildruck für Fitnessstudios und Kampfsportschulen', description: 'Trainer-Shirts, Tank Tops, Funktionsshirts, Hoodies, Heavy Oversize Tees und Caps mit Logo für Fitnessstudios, Crossfit-Boxen, Boxclubs, MMA- und Kampfsportschulen, Yoga-Studios und Personal Trainer, ab 1 Stück ohne Mindestmenge, Staffelpreise ab 10 Stück, Mitglieder-Merch auch per Print-on-Demand ohne Lager.', provider: { '@id': 'https://westernprint.de/#organization' }, areaServed: [{ '@type': 'City', name: 'Oberhausen' }, { '@type': 'AdministrativeArea', name: 'Ruhrgebiet' }, { '@type': 'AdministrativeArea', name: 'Nordrhein-Westfalen' }, { '@type': 'Country', name: 'Deutschland' }], audience: { '@type': 'BusinessAudience', audienceType: 'Fitnessstudios, Crossfit-Boxen, Kampfsportschulen, Yoga-Studios, Personal Trainer' }, url: `${site.url}/fuer/fitness-und-kampfsport`,
+  { '@context': 'https://schema.org', '@type': 'Service', name: 'Gym- und Kampfsport-Kleidung mit Logo bedrucken', serviceType: 'Textildruck für Fitnessstudios und Kampfsportschulen', description: 'Trainer-Shirts, Tank Tops, Funktionsshirts, Hoodies und Heavy Oversize Tees mit Logo für Fitnessstudios, Crossfit-Boxen, Boxclubs, MMA- und Kampfsportschulen, Yoga-Studios und Personal Trainer, ab 1 Stück ohne Mindestmenge, Staffelpreise ab 10 Stück, Mitglieder-Merch auch per Print-on-Demand ohne Lager.', provider: { '@id': 'https://westernprint.de/#organization' }, areaServed: [{ '@type': 'City', name: 'Oberhausen' }, { '@type': 'AdministrativeArea', name: 'Ruhrgebiet' }, { '@type': 'AdministrativeArea', name: 'Nordrhein-Westfalen' }, { '@type': 'Country', name: 'Deutschland' }], audience: { '@type': 'BusinessAudience', audienceType: 'Fitnessstudios, Crossfit-Boxen, Kampfsportschulen, Yoga-Studios, Personal Trainer' }, url: `${site.url}/fuer/fitness-und-kampfsport`,
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Gym-Kleidung mit Logo, Preis pro Stück bei 10 Stück, ein Druck', itemListElement: preise.filter((r) => /^\d/.test(r.p[1])).map((r) => ({ '@type': 'Offer', name: `${r.t} mit Studio-Logo (${r.m})`, price: r.p[1].replace(',', '.'), priceCurrency: 'EUR', eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 10 }, priceSpecification: { '@type': 'UnitPriceSpecification', price: r.p[1].replace(',', '.'), priceCurrency: 'EUR', valueAddedTaxIncluded: false } })) },
   },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
@@ -106,7 +104,7 @@ const ld = [
     stand={STAND} mengen={mengen} preise={preise} zusatz={zusatz}
     preisTitel="Preise für Gym-Kleidung mit Logo"
     preisText="Preis pro Stück in Euro, netto zzgl. 19 % MwSt., mit einem Druck vorne, Textil inklusive. Großer Rückendruck statt vorne ab 50 Stück 1,00 €, ab 100 Stück 1,50 € mehr. Team-Shirts und Verkaufsware mischt ihr frei."
-    preisHinweis="T-Shirts, Hoodie, Sweatshirt und Polo Stand 22.10.2026, Tank Top bis Cap Stand 18.10.2026. Keine Einrichtungskosten, keine Filmkosten. Das genaue Angebot mit festem Stückpreis bekommt ihr an Werktagen innerhalb von 24 Stunden."
+    preisHinweis="T-Shirts, Hoodie, Sweatshirt und Polo Stand 22.10.2026, Tank Top bis Jogger Stand 18.10.2026. Keine Einrichtungskosten, keine Filmkosten. Das genaue Angebot mit festem Stückpreis bekommt ihr an Werktagen innerhalb von 24 Stunden."
     branchenTitel="Für diese Studios und Schulen drucken wir"
     branchenText="Vom Personal Trainer mit drei Shirts bis zur Kette mit fünf Studios. Logo klein auf der Brust, groß auf dem Rücken, Name oder Gürtelgrad einzeln."
     branchen={branchen}
@@ -123,7 +121,7 @@ const ld = [
     formFacts={['Ab 1 Stück, keine Mindestmenge', 'DTF auf Funktionsware aus Polyester', 'Mitglieder-Merch auch per Print-on-Demand', 'Lieferung ins Studio oder Abholung in Oberhausen']}
     formImage="/img/druck-makro.jpg" formImageAlt="Nahaufnahme eines frischen DTF-Drucks auf dunklem Stoff"
     formPlaceholder="z. B. 8 Trainer-Shirts schwarz mit Logo vorne und COACH hinten, 20 Oversize Tees zum Verkauf mit großem Rückenmotiv"
-    produkte={['T-Shirts und Oversize Tees', 'Tank Tops', 'Funktionsshirts (Polyester)', 'Hoodies und Sweatshirts', 'Jogger und Caps', 'Mehrere Teile', 'Mitglieder-Merch per Print-on-Demand', 'Eigene Teile bedrucken']}
+    produkte={['T-Shirts und Oversize Tees', 'Tank Tops', 'Funktionsshirts (Polyester)', 'Hoodies und Sweatshirts', 'Jogger', 'Mehrere Teile', 'Mitglieder-Merch per Print-on-Demand', 'Eigene Teile bedrucken']}
     brancheLabel="Studio oder Schule"
     topic="Fitness und Kampfsport" subject="Anfrage Gym-Kleidung (Fitness und Kampfsport) über westernprint.de"
     faqTitel="Fragen aus Gym und Kampfsportschule"

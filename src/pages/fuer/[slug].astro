@@ -25,7 +25,7 @@ const genericSteps = [
   { t: 'Druck und Lieferung', d: 'Produktion in Oberhausen, jedes Teil geprüft. Versand mit DHL, sortiert nach Größe, oder Abholung.' },
 ];
 const steps = (z.steps && z.steps.length === 3 ? z.steps : genericSteps).map((st, i) => ({ ...st, icon: stepIcons[i] }));
-const iconFor = (t: string) => /hoodie|sweat|pullover/i.test(t) ? 'hoodie' : /cap|beanie|mütze/i.test(t) ? 'baseball-cap' : /beutel|tote|tasche|bag/i.test(t) ? 'tote' : /jacke|softshell|weste/i.test(t) ? 'coat-hanger' : /print-on-demand|versand|shop/i.test(t) ? 'package' : /short|hose|jogger/i.test(t) ? 'pants' : 't-shirt';
+const iconFor = (t: string) => /hoodie|sweat|pullover/i.test(t) ? 'hoodie' : /beanie|mütze/i.test(t) ? 'beanie' : /beutel|tote|tasche|bag/i.test(t) ? 'tote' : /jacke|softshell|weste/i.test(t) ? 'coat-hanger' : /print-on-demand|versand|shop/i.test(t) ? 'package' : /short|hose|jogger/i.test(t) ? 'pants' : 't-shirt';
 // Service-Schema ohne ungeklärte Aussagen (Waschtemperatur, Versandbeträge), wie in llms-full.txt.
 // Der sichtbare Text und die Meta-Description bleiben unverändert, bis der Inhaber entscheidet.
 const UNGEKLAERT = /wasch\w*[^.]*\b60\s*(°|grad)|\b60\s*(°|grad)[^.]*wasch|an den (messe)?stand\b/i;
