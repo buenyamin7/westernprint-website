@@ -25,8 +25,7 @@ const preise = [
   zeile('Sweatshirt', 'Sweatshirt'),
   { t: 'Bistroschürze', m: 'kurz oder lang, mit Logo', p: ['im Angebot', 'im Angebot', 'im Angebot', 'im Angebot', 'im Angebot'] },
   { t: 'Latzschürze', m: 'mit Tasche, Logo auf Brust oder Tasche', p: ['im Angebot', 'im Angebot', 'im Angebot', 'im Angebot', 'im Angebot'] },
-  // Cap: EK 7,50 (Flexfit 110, POD-DB) plus Aufschlag für einen Druck vorne: 1 Stück +12, ab 10 +8, 50 +6,50, 100 +5,50, 200 +5,00 (Staffel vom 14.10.2026). Schürzen: kein EK im Katalog, Preis im Angebot.
-  { t: 'Cap', m: 'Flexfit 110, Logo vorne', p: ['19,50', '15,50', '14,00', '13,00', '12,50'] },
+  // Schürzen: kein EK im Katalog, Preis im Angebot.
 ];
 /** Nettopreis als Text aus der Tabelle oben: netto('Poloshirt', 10) -> '13,22' */
 const netto = (t: string, menge: number) => preise.find((r) => r.t === t)!.p[mengen.indexOf(`${menge} Stück`)];
@@ -45,7 +44,7 @@ const rollen = [
   { r: 'Service und Theke', t: 'Poloshirt oder T-Shirt in Schwarz, Navy oder Anthrazit mit kleinem Brustlogo, dazu Bistroschürze', w: 'Dunkle Farben verzeihen Flecken, das Logo bleibt lesbar, die Schürze schützt und trägt das Logo noch einmal auf Hüfthöhe.' },
   { r: 'Küche', t: 'Latzschürze mit Tasche und Logo, eigene Kochjacke anliefern', w: 'Die Schürze bekommt das meiste ab und wird am häufigsten gewaschen. Logo auf der Brust oder auf der Tasche, wo es nicht am Herd anliegt.' },
   { r: 'Barista und Café', t: 'Bio-T-Shirt oder Hoodie mit Logo, Schürze aus Canvas', w: 'Café-Teams tragen das Shirt auch nach der Schicht, ein weicher Stoff und ein sauber gedrucktes Logo wirken wie Merch, nicht wie Uniform.' },
-  { r: 'Lieferfahrer und Außer-Haus', t: 'Hoodie oder Sweatshirt mit großem Rückendruck, Cap', w: 'An der Haustür zählt der Rücken: Name des Lokals, Telefonnummer oder Webadresse groß und lesbar.' },
+  { r: 'Lieferfahrer und Außer-Haus', t: 'Hoodie oder Sweatshirt mit großem Rückendruck', w: 'An der Haustür zählt der Rücken: Name des Lokals, Telefonnummer oder Webadresse groß und lesbar.' },
   { r: 'Hotel: Rezeption, Housekeeping, Frühstück', t: 'Hemd oder Polo für die Rezeption, T-Shirt oder Polo für Housekeeping, Schürze fürs Frühstück', w: 'Jede Abteilung in einer Farbe, dasselbe Logo, eine Rechnung. Nachschub pro Abteilung einzeln.' },
 ];
 const services = [
@@ -68,9 +67,9 @@ const blocks = [
   { h: 'Imbiss, Eisdiele, Foodtruck: kleine Teams, kleine Mengen', p: 'Viele Gastro-Betriebe haben drei bis acht Leute. Dafür braucht es keine Mindestmenge: Wir drucken ab 1 Stück, Staffelpreise beginnen bei 10, Größen und Modelle mischt ihr frei. Ein Foodtruck mit vier Shirts und vier Schürzen ist bei uns ein normaler Auftrag, kein Sonderfall.' },
 ];
 const faqs = [
-  { q: 'Wo bekommen Restaurants und Cafés Shirts und Schürzen mit Logo?', a: `Bei westernprint in Oberhausen: T-Shirts, Poloshirts, Hoodies, Hemden, Schürzen und Caps mit eurem Logo, ab 1 Stück ohne Mindestmenge. Ein Poloshirt mit Logo kostet bei 10 Stück ${nb('Poloshirt', 10)} pro Stück, Stand ${STAND}. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig, einzelne Teile für neue Aushilfen bestellt ihr in 1 bis 3 Werktagen nach. Lieferung per DHL ins Lokal oder Abholung in Oberhausen.` },
+  { q: 'Wo bekommen Restaurants und Cafés Shirts und Schürzen mit Logo?', a: `Bei westernprint in Oberhausen: T-Shirts, Poloshirts, Hoodies, Hemden und Schürzen mit eurem Logo, ab 1 Stück ohne Mindestmenge. Ein Poloshirt mit Logo kostet bei 10 Stück ${nb('Poloshirt', 10)} pro Stück, Stand ${STAND}. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig, einzelne Teile für neue Aushilfen bestellt ihr in 1 bis 3 Werktagen nach. Lieferung per DHL ins Lokal oder Abholung in Oberhausen.` },
   { q: 'Bedruckt ihr Schürzen mit Logo?', a: 'Ja. westernprint bedruckt Bistroschürzen (kurz und lang), Latzschürzen mit Tasche und Vorbinder mit eurem Logo, auf der Brust, mittig oder auf der Tasche. Wir besorgen die Schürzen in Schwarz und weiteren Farben oder bedrucken eure vorhandenen. Den Preis je Modell nennen wir im Angebot, an Werktagen innerhalb von 24 Stunden.' },
-  { q: 'Was kostet Gastro-Kleidung mit Logo?', a: `Ein Poloshirt (Stedman Classic Polo) mit einem Druck kostet bei westernprint ${nb('Poloshirt', 1)} als Einzelstück, ${nb('Poloshirt', 10)} bei 10 Stück und ${nb('Poloshirt', 50)} bei 50 Stück. Ein T-Shirt Basic (Stedman Classic-T) kostet ${nb('T-Shirt Basic', 10)} bei 10 Stück, ein Hoodie für Lieferfahrer ${nb('Hoodie', 10)} bei 10 Stück. Alle Preise pro Stück inklusive Textil und einem Druck, Stand ${STAND}. Schürzen und Caps stehen im Angebot.` },
+  { q: 'Was kostet Gastro-Kleidung mit Logo?', a: `Ein Poloshirt (Stedman Classic Polo) mit einem Druck kostet bei westernprint ${nb('Poloshirt', 1)} als Einzelstück, ${nb('Poloshirt', 10)} bei 10 Stück und ${nb('Poloshirt', 50)} bei 50 Stück. Ein T-Shirt Basic (Stedman Classic-T) kostet ${nb('T-Shirt Basic', 10)} bei 10 Stück, ein Hoodie für Lieferfahrer ${nb('Hoodie', 10)} bei 10 Stück. Alle Preise pro Stück inklusive Textil und einem Druck, Stand ${STAND}. Schürzen stehen mit Preis im Angebot.` },
   { q: 'Gibt es eine Mindestmenge für Gastro-Kleidung?', a: 'Nein. westernprint druckt ab 1 Stück. Staffelpreise gelten ab 10 Stück, ab 50 Stück wird es noch einmal günstiger. Service, Küche und Theke könnt ihr in einer Bestellung mischen, auch verschiedene Farben und Größen, ohne Aufpreis.' },
   { q: 'Hält der Druck die Wäsche in der Gastronomie aus?', a: 'Ja, wenn ihr bei 30 Grad auf links wascht, ohne Weichspüler und ohne Trockner. Der DTF-Druck bleibt dann deckend und elastisch. Fettflecken behandelt ihr vor der Wäsche vor, Bleiche schadet jedem Textildruck. Wäscht eure Wäscherei bei 60 Grad oder heißer, sagt es uns vor der Bestellung, dann klären wir vorher, was passt.' },
   { q: 'Können wir unsere eigenen Schürzen und Kochjacken bedrucken lassen?', a: 'Ja. westernprint bedruckt angelieferte Schürzen, Kochjacken, Shirts und Polos, ihr zahlt nur den Druck. Nennt vorher kurz das Material, wir prüfen, ob es sich für DTF eignet. Plant 2 bis 3 Prozent Reserve ein, für Materialfehler an angelieferter Ware haften wir nicht.' },
@@ -84,7 +83,7 @@ const faqs = [
   { q: 'Können wir die Kleidung in Oberhausen abholen?', a: `Ja, kostenlos in der Schenkendorfstraße 45 in Oberhausen, ${oeffnungszeiten.text}, nach kurzer Absprache. Alternativ schickt westernprint die Kleidung per DHL mit Sendungsnummer ins Lokal, deutschlandweit.` },
 ];
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: 'Gastro-Kleidung und Hotelkleidung mit Logo bedrucken', serviceType: 'Textildruck für Gastronomie und Hotels', description: 'Shirts, Poloshirts, Hemden, Hoodies, Schürzen und Caps mit Logo für Restaurants, Cafés, Bars, Imbisse, Bäckereien, Foodtrucks, Catering und Hotels, ab 1 Stück ohne Mindestmenge, Staffelpreise ab 10 Stück, einzeln nachbestellbar. Eigene Schürzen und Kochjacken können angeliefert werden.', provider: { '@id': 'https://westernprint.de/#organization' }, areaServed: [{ '@type': 'City', name: 'Oberhausen' }, { '@type': 'AdministrativeArea', name: 'Ruhrgebiet' }, { '@type': 'AdministrativeArea', name: 'Nordrhein-Westfalen' }, { '@type': 'Country', name: 'Deutschland' }], audience: { '@type': 'BusinessAudience', audienceType: 'Restaurants, Cafés, Bars, Imbisse, Bäckereien, Catering und Hotels' }, url: `${site.url}/fuer/restaurants-und-cafes`,
+  { '@context': 'https://schema.org', '@type': 'Service', name: 'Gastro-Kleidung und Hotelkleidung mit Logo bedrucken', serviceType: 'Textildruck für Gastronomie und Hotels', description: 'Shirts, Poloshirts, Hemden, Hoodies und Schürzen mit Logo für Restaurants, Cafés, Bars, Imbisse, Bäckereien, Foodtrucks, Catering und Hotels, ab 1 Stück ohne Mindestmenge, Staffelpreise ab 10 Stück, einzeln nachbestellbar. Eigene Schürzen und Kochjacken können angeliefert werden.', provider: { '@id': 'https://westernprint.de/#organization' }, areaServed: [{ '@type': 'City', name: 'Oberhausen' }, { '@type': 'AdministrativeArea', name: 'Ruhrgebiet' }, { '@type': 'AdministrativeArea', name: 'Nordrhein-Westfalen' }, { '@type': 'Country', name: 'Deutschland' }], audience: { '@type': 'BusinessAudience', audienceType: 'Restaurants, Cafés, Bars, Imbisse, Bäckereien, Catering und Hotels' }, url: `${site.url}/fuer/restaurants-und-cafes`,
     hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Gastro-Kleidung mit Logo, Preis pro Stück bei 10 Stück, ein Druck', itemListElement: preise.filter((r) => /^\d/.test(r.p[1])).map((r) => ({ '@type': 'Offer', name: `${r.t} mit Logo (${r.m})`, price: r.p[1].replace(',', '.'), priceCurrency: 'EUR', eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 10 }, priceSpecification: { '@type': 'UnitPriceSpecification', price: r.p[1].replace(',', '.'), priceCurrency: 'EUR', valueAddedTaxIncluded: false } })) },
   },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
@@ -104,7 +103,7 @@ const ld = [
     stand={STAND} mengen={mengen} preise={preise} zusatz={zusatz}
     preisTitel="Preise für Gastro-Kleidung mit Logo"
     preisText="Preis pro Stück in Euro, netto zzgl. 19 % MwSt., mit einem Druck vorne, Textil inklusive. Großer Rückendruck statt vorne ab 50 Stück 1,00 €, ab 100 Stück 1,50 € mehr. Service, Küche und Theke mischt ihr frei."
-    preisHinweis="Cap Stand 18.10.2026, übrige Teile Stand 22.10.2026. Schürzen und angelieferte Kochjacken stehen mit Preis im Angebot, an Werktagen innerhalb von 24 Stunden. Keine Einrichtungskosten."
+    preisHinweis="Schürzen und angelieferte Kochjacken stehen mit Preis im Angebot, an Werktagen innerhalb von 24 Stunden. Keine Einrichtungskosten."
     branchenTitel="Für diese Betriebe drucken wir"
     branchenText="Vom Kiosk mit zwei Leuten bis zum Hotel mit vier Abteilungen. Das Logo sitzt klein auf der Brust, auf der Schürze oder groß auf dem Rücken."
     branchen={branchen}
@@ -121,7 +120,7 @@ const ld = [
     formFacts={['Ab 1 Stück, keine Mindestmenge', 'Schürzen besorgen wir oder bedrucken eure', 'Nachschub einzeln in 1 bis 3 Werktagen', 'Lieferung ins Lokal oder Abholung in Oberhausen']}
     formImage="/img/lager-regal-werkstatt.jpg" formImageAlt="Lager mit Rohware in der Werkstatt"
     formPlaceholder="z. B. 6 Polos schwarz, 6 Bistroschürzen schwarz, Logo links auf der Brust und auf der Schürze mittig, Lokalname auf dem Rücken"
-    produkte={['Shirts und Polos', 'Schürzen', 'Hemden', 'Hoodies und Sweatshirts', 'Caps', 'Mehrere Teile', 'Eigene Schürzen oder Kochjacken bedrucken']}
+    produkte={['Shirts und Polos', 'Schürzen', 'Hemden', 'Hoodies und Sweatshirts', 'Mehrere Teile', 'Eigene Schürzen oder Kochjacken bedrucken']}
     brancheLabel="Betrieb"
     topic="Gastro und Hotels" subject="Anfrage Gastro-Kleidung (Restaurants, Cafés, Hotels) über westernprint.de"
     faqTitel="Fragen aus Gastronomie und Hotellerie"

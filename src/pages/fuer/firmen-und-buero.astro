@@ -25,9 +25,7 @@ const preise = [
   zeile('Hemd', 'Hemd'),
   zeile('Softshelljacke', 'Softshelljacke'),
   // Fleeceweste: EK 7,62 (POD-DB) plus Aufschlag wie in preise.ts (ein Druck vorne: 1 Stück +12, ab 10 +8, 50 +6,50, 100 +5,50, 200 +5,00).
-  // Cap: EK 7,50 plus Aufschlag für einen Druck vorne (+12 / +8 / +6,50 / +5,50 / +5,00), Staffel vom 14.10.2026.
   { t: 'Fleeceweste', m: 'Stedman Classic Fleece Vest', p: ['19,62', '15,62', '14,12', '13,12', '12,62'] },
-  { t: 'Cap', m: 'Flexfit 110, Logo vorne', p: ['19,50', '15,50', '14,00', '13,00', '12,50'] },
 ];
 /** Nettopreis als Text aus der Tabelle oben: netto('Poloshirt', 10) -> '13,22' */
 const netto = (t: string, menge: number) => preise.find((r) => r.t === t)!.p[mengen.indexOf(`${menge} Stück`)];
@@ -46,8 +44,8 @@ const rollen = [
   { r: 'Empfang, Beratung, Vertrieb', t: 'Poloshirt oder Hemd mit kleinem Brustlogo', w: 'Sieht gepflegt aus, bleibt bequem, passt zu Jeans und Stoffhose. Hemd für Kundentermine, Polo für den Alltag.' },
   { r: 'Büro und Team', t: 'Hoodie, Sweatshirt oder Bio-T-Shirt', w: 'Wird auch nach Feierabend getragen, also läuft euer Logo mit. Bio-Baumwolle von Stanley/Stella für den weichen Griff.' },
   { r: 'Außendienst, Lager, Fahrer', t: 'Softshelljacke oder Fleeceweste mit Logo, T-Shirt darunter', w: 'Warm, wind- und wasserabweisend, Logo bleibt sichtbar, wenn die Jacke zu ist.' },
-  { r: 'Messe und Events', t: 'Einheitliche Polos je Rolle, Caps für den Stand', w: 'Standpersonal ist auf einen Blick erkennbar. Mehr dazu auf der Seite für Messen und Aussteller.' },
-  { r: 'Onboarding und Geschenke', t: 'Set aus Hoodie, Cap und Beutel mit Namen', w: 'Neue Kolleginnen und Kollegen bekommen am ersten Tag etwas in die Hand, Jubiläen und Weihnachten laufen über dieselbe Datei.' },
+  { r: 'Messe und Events', t: 'Einheitliche Polos je Rolle, Beutel als Give-away', w: 'Standpersonal ist auf einen Blick erkennbar. Mehr dazu auf der Seite für Messen und Aussteller.' },
+  { r: 'Onboarding und Geschenke', t: 'Set aus Hoodie, T-Shirt und Beutel mit Namen', w: 'Neue Kolleginnen und Kollegen bekommen am ersten Tag etwas in die Hand, Jubiläen und Weihnachten laufen über dieselbe Datei.' },
 ];
 const services = [
   { icon: 'arrows-clockwise', t: 'Einzeln nachbestellen', d: 'Neue Kollegin, neuer Praktikant: Ihr bestellt ein einzelnes Teil nach, mit demselben Logo in derselben Position. Die Druckdaten bleiben bei uns gespeichert.' },
@@ -104,7 +102,7 @@ const ld = [
     answer={`westernprint in Oberhausen bedruckt Firmenkleidung mit Logo für Firmen, Büros, Agenturen, Kanzleien, Praxen und Dienstleister, ab 1 Stück ohne Mindestmenge. Ein Poloshirt mit Logo kostet bei 10 Stück ${netto('Poloshirt', 10)} € netto, ein Bio-T-Shirt ${netto('T-Shirt Bio', 10)} € netto, ein Hoodie ${netto('Hoodie', 10)} € netto, eine Softshelljacke ${netto('Softshelljacke', 10)} € netto pro Stück, Stand ${STAND}. Ihr schickt Logo und Größenliste, wir packen pro Person beschriftet. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig, einzelne Teile für neue Mitarbeitende bestellt ihr später nach, mit demselben Druck. Eigene Kleidung könnt ihr anliefern, dann zahlt ihr nur den Druck.`}
     stand={STAND} mengen={mengen} preise={preise} zusatz={zusatz}
     preisTitel="Preise für Firmenkleidung mit Logo"
-    preisText="Preis pro Stück in Euro, netto zzgl. 19 % MwSt., mit einem Druck vorne, Textil inklusive. Großer Rückendruck statt vorne ab 50 Stück 1,00 €, ab 100 Stück 1,50 € mehr. Größen, Farben und Damen-/Herrenschnitte könnt ihr mischen. Fleeceweste und Cap Stand 18.10.2026, übrige"
+    preisText="Preis pro Stück in Euro, netto zzgl. 19 % MwSt., mit einem Druck vorne, Textil inklusive. Großer Rückendruck statt vorne ab 50 Stück 1,00 €, ab 100 Stück 1,50 € mehr. Größen, Farben und Damen-/Herrenschnitte könnt ihr mischen. Fleeceweste Stand 18.10.2026, übrige"
     branchenTitel="Für diese Firmen drucken wir"
     branchenText="Vom Zwei-Personen-Büro bis zum Unternehmen mit mehreren Standorten. Das Logo sitzt dezent auf der Brust oder groß auf dem Rücken, auf Wunsch mit Name oder Abteilung."
     branchen={branchen}
@@ -121,7 +119,7 @@ const ld = [
     formFacts={['Ab 1 Stück, keine Mindestmenge', 'Staffelpreise ab 10 Stück', 'Größenliste, pro Person beschriftet', 'Eigene Kleidung bedrucken möglich']}
     formImage="/img/workwear-team-halle.jpg" formImageAlt="Team in Poloshirts mit Firmenlogo"
     formPlaceholder="z. B. 12 Polos navy und 4 Softshelljacken, Logo links auf der Brust, Firmenname auf dem Rücken, Größenliste folgt"
-    produkte={['Poloshirts', 'Hemden', 'T-Shirts', 'Sweatshirts oder Hoodies', 'Softshelljacken oder Westen', 'Caps und Beutel', 'Mehrere Teile', 'Eigene Kleidung bedrucken']}
+    produkte={['Poloshirts', 'Hemden', 'T-Shirts', 'Sweatshirts oder Hoodies', 'Softshelljacken oder Westen', 'Beutel', 'Mehrere Teile', 'Eigene Kleidung bedrucken']}
     brancheLabel="Branche"
     topic="Firmenkleidung" subject="Anfrage Firmenkleidung (Firmen und Büro) über westernprint.de"
     faqTitel="Fragen von Firmen und Büros"
