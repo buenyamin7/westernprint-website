@@ -94,7 +94,7 @@ const abschlussHoodie = abschlussModell('classic-hoodie');
 const abschlussShirt = abschlussModell('classic-t');
 
 const RECHNUNG = 'Ihr bekommt eine Rechnung der westernprint GmbH mit ausgewiesener Umsatzsteuer. Neue Kunden zahlen vorab per Überweisung, für Stammkunden ist Zahlung auf Rechnung nach Absprache möglich. Die Rechnung geht auf Wunsch an die Firma, die Schule, den Förderverein oder den Verein.';
-const LIEFERZEIT = 'Das Angebot kommt an Werktagen innerhalb von 24 Stunden, mit festem Stückpreis und Liefertermin. Nach eurer Freigabe des Korrekturabzugs ist eine Serie in 5 bis 7 Werktagen fertig, Einzelstücke in 1 bis 3 Werktagen. Danach geht die Ware per DHL mit Sendungsnummer raus, deutschlandweit.';
+const LIEFERZEIT = 'Das Angebot kommt an Werktagen innerhalb von 24 Stunden, mit festem Stückpreis. Nach eurer Freigabe des Korrekturabzugs ist eine Serie in 5 bis 7 Werktagen fertig, Einzelstücke in 1 bis 3 Werktagen. Danach geht die Ware per DHL mit Sendungsnummer raus, deutschlandweit.';
 const WASCHEN = 'Ja. Wir drucken per DTF, deckend auf hellen und dunklen Stoffen, dehnbar und waschfest. Das Verfahren nutzen wir auch für Arbeitskleidung, die täglich gewaschen wird. Waschen bei 30 Grad auf links, ohne Weichspüler, nicht in den Trockner.';
 
 export const produktseiten: Produktseite[] = [
@@ -161,7 +161,7 @@ export const produktseiten: Produktseite[] = [
       { icon: 'wrench', t: 'Firmen und Handwerk', d: 'Firmenlogo auf Brust oder Rücken, Telefonnummer oder Webadresse dazu. Einzeln nachbestellbar für neue Mitarbeitende, eigene Arbeitskleidung könnt ihr anliefern.', href: '/fuer/handwerksbetriebe', cta: 'Arbeitskleidung mit Firmenlogo' },
       { icon: 'users', t: 'Vereine und Teams', d: `Vereinslogo, Sponsor, Namen und Rückennummern, jedes Teil einzeln nach Liste. Namen und Nummern kosten ${zusatzNb('Namen und Rückennummern')} pro Teil. Der Druck hält auch auf Funktionsware aus Polyester.`, href: '/fuer/sportvereine', cta: 'Trikots und Vereinsshirts' },
       { icon: 'backpack', t: 'Kitas und Schulen', d: `Schul-Shirts, Kita-Abschluss und Klassenfahrt, Größen ab 0 Monaten bis 5XL, auf Wunsch mit dem Namen jedes Kindes. Für Abschlussklassen gibt es Klassenpreise mit Druck vorne und hinten, zum Beispiel ${abschlussEuro(abschlussShirt.preisAb10)} € brutto für das Classic-T.`, href: '/fuer/kitas-und-schulen', cta: 'Kita- und Schul-Shirts' },
-      { icon: 'confetti', t: 'Events, Firmenlauf, Feiern', d: 'Laufshirts mit Firmenlogo und Teamname, Crew-Shirts fürs Festival, Shirts für JGA und Geburtstag. Ein Motiv, viele Größen, fester Termin.', href: '/fuer/firmenlauf-und-sponsorenlauf', cta: 'Laufshirts und Event-Shirts' },
+      { icon: 'confetti', t: 'Events, Firmenlauf, Feiern', d: 'Laufshirts mit Firmenlogo und Teamname, Crew-Shirts fürs Festival, Shirts für JGA und Geburtstag. Ein Motiv, viele Größen, Termin nach Absprache.', href: '/fuer/firmenlauf-und-sponsorenlauf', cta: 'Laufshirts und Event-Shirts' },
     ],
     zusatz: ['Großer Rückendruck statt Brustdruck', 'Zweite Druckseite', 'Namen und Rückennummern', 'Ärmeldruck', 'Nackenprint'],
     faqs: [

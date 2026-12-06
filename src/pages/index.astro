@@ -115,7 +115,7 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
     <Tiles items={[
       { href: '/druckverfahren', img: '/img/druck-outside.jpg', pos: 'center 40%', tag: 'Unser Standard', t: 'DTF-Transferdruck', d: 'Brillante Farben, feine Linien, waschfest. Auf Baumwolle, Mischgewebe und Polyester. Ab 1 Stück.', big: true, cta: 'So funktioniert DTF' },
       { href: '/druckverfahren', img: '/img/druck-makro.jpg', tag: 'Fotorealistisch', t: 'DTG-Direktdruck', d: 'Direkt ins Gewebe gedruckt, weicher Griff. Für Einzelstücke und Bio-Baumwolle.', cta: 'Verfahren vergleichen' },
-      { href: '/grossauflagen', img: '/img/lager-regal-werkstatt.jpg', pos: 'center 60%', tag: 'Ab 50 Stück', t: 'Großauflagen', d: 'Vereine, Firmen, Schulen, Events. Staffelpreise, Korrekturabzug, fester Liefertermin.', cta: 'Angebot in 24h' },
+      { href: '/grossauflagen', img: '/img/lager-regal-werkstatt.jpg', pos: 'center 60%', tag: 'Ab 50 Stück', t: 'Großauflagen', d: 'Vereine, Firmen, Schulen, Events. Staffelpreise, Korrekturabzug, Termin nach Absprache.', cta: 'Angebot in 24h' },
       { href: '/textilien', img: '/img/streetwear-group.jpg', pos: 'center 30%', tag: 'Über 500 Farben', t: 'Textilien ab Lager', d: 'Stanley/Stella, Stedman, Build Your Brand, Urban Classics. Oder du lieferst eigene Ware an.', cta: 'Sortiment ansehen' },
       { href: '/print-on-demand', img: '/img/streetwear/model-man.jpg', pos: 'center 20%', tag: 'Für Shop-Betreiber', t: 'Print-on-Demand', d: 'Shopify-App installieren, wir drucken und versenden jede Bestellung in 1 bis 3 Werktagen. Auch für Etsy-Shops. Kein Lager, keine Grundgebühr.', cta: 'App ansehen' },
     ]} rows="clamp(280px, 30vw, 420px)" />
@@ -132,7 +132,7 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
         <ol class="steps">
           {[
             { icon: 'chat-circle-dots', t: 'Anfrage senden', d: 'Motiv, Textil, Stückzahl und Wunschtermin. Per Formular, WhatsApp oder Mail, auch als Skizze.' },
-            { icon: 'file-text', t: 'Angebot in 24 Stunden', d: 'Fester Preis, Korrekturabzug mit deinem Motiv auf dem Textil, Liefertermin. Du gibst frei.' },
+            { icon: 'file-text', t: 'Angebot in 24 Stunden', d: 'Fester Preis und Korrekturabzug mit deinem Motiv auf dem Textil. Den Termin stimmen wir mit dir ab, du gibst frei.' },
             { icon: 'package', t: 'Druck und Versand', d: 'Einzelstücke fertig in 1 bis 3 Werktagen, Serien ab 50 Stück in 5 bis 7 Werktagen. Jedes Teil geprüft, Versand mit DHL oder Abholung in Oberhausen.' },
           ].map((s, i) => (
             <li class={`step reveal reveal-d${i}`}>
@@ -153,7 +153,7 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
             <div><dt>Druckposition</dt><dd>Brust, Rücken, Ärmel</dd></div>
             <div class="total"><dt>Antwort</dt><dd>in 24 Stunden</dd></div>
           </dl>
-          <p class="muted">Kein Motiv? Wir setzen Schriftzüge und einfache Logos kostenlos für dich.</p>
+          <p class="muted">Kein Motiv? Wir setzen Schriftzüge und einfache Logos für dich, den Preis dafür nennen wir im Angebot.</p>
           <a href="/kontakt" class="btn btn-primary">Angebot in 24h</a>
         </aside>
       </div>
@@ -220,7 +220,7 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
     <Tiles items={[
       { href: '/fuer/sportvereine', img: '/img/vereinskleidung-trikots.jpg', pos: 'center 55%', t: 'Vereine und Teams', d: 'Trikots, Trainingsshirts, Fan-Merch mit Namen und Nummern. Mischgrößen ohne Aufpreis.' },
       { href: '/fuer/firmen-und-buero', img: '/img/firmen-polos-buero.jpg', pos: 'center 50%', t: 'Firmen und Büro', d: 'Polos, Hemden, Hoodies und Softshell mit Logo. Größenliste, einzeln nachbestellbar.' },
-      { href: '/fuer/abschlussklassen', img: '/img/streetwear-group.jpg', pos: 'center 30%', t: 'Events und Abschluss', d: 'Abishirts, JGA, Festival-Crew. Ein Motiv, viele Größen, fester Termin.' },
+      { href: '/fuer/abschlussklassen', img: '/img/streetwear-group.jpg', pos: 'center 30%', t: 'Events und Abschluss', d: 'Abishirts, JGA, Festival-Crew. Ein Motiv, viele Größen, Termin nach Absprache.' },
       { href: '/fuer/restaurants-und-cafes', img: '/img/gastro-schuerzen-cafe.jpg', pos: 'center 50%', t: 'Gastro und Hotels', d: 'Schürzen, Shirts und Polos fürs Team. Einheitlich, waschfest, Nachschub in 1 bis 3 Werktagen.' },
       { href: '/fuer/streetwear-brands', img: '/img/streetwear-trio.jpg', pos: 'center 25%', t: 'Streetwear-Brands', d: 'Print on Demand ab 1 Stück: Heavy Oversize bis 460 g/m², Nackenprint statt Etikett, Shopify-App. Auf Wunsch Serie zum Staffelpreis.' },
       { href: '/print-on-demand', img: '/img/werkstatt-dtf-drucker.jpg', pos: 'center 45%', t: 'Shop-Betreiber', d: 'Print-on-Demand: Wir drucken und versenden deine Shop-Bestellungen neutral in deinem Namen.' },
