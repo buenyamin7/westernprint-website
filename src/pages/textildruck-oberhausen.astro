@@ -55,7 +55,7 @@ const faqs = [
   { q: 'Wie schnell geht ein Einzelstück?', a: 'Einzelstücke sind in der Regel in 1 bis 3 Werktagen fertig. Wenn es eilig ist, sag uns den Termin, Express ist auf Anfrage möglich.' },
   { q: 'Was kostet ein bedrucktes T-Shirt in Oberhausen?', a: `Ein T-Shirt Basic (${basicModell}) mit einem Druck kostet bei westernprint in Oberhausen einzeln ${nb(1)}. Ab 10 Stück gelten Staffelpreise, bei 10 Stück ${nb(10)} pro Stück, bei 50 Stück ${nb(50)}. Einrichtungskosten fallen nicht an. Alle Preisbeispiele stehen auf der Seite „Was kostet Textildruck?“ (Stand ${PREIS_STAND}).` },
   // Lieferzeit und Versandkosten wie auf /versand (Inhaber, 29.09.2026). Express hier bewusst nicht erwähnen.
-  { q: 'Wie lange dauert die Lieferung aus Oberhausen?', a: 'Von der Bestellung bis zur Lieferung vergehen bei westernprint 3 bis 5 Werktage. Das gilt für Einzelstücke, Shop-Bestellungen und Muster, innerhalb Deutschlands wie ins Ausland. Serien sind 5 bis 7 Werktage nach Freigabe des Korrekturabzugs fertig, der Liefertermin steht im Angebot. Der Versand mit DHL kostet innerhalb Deutschlands 4,90 € und ins Ausland 9,90 €, ab 500 € Warenwert (brutto) ist er kostenlos.' },
+  { q: 'Wie lange dauert die Lieferung aus Oberhausen?', a: 'Von der Bestellung bis zur Lieferung vergehen bei westernprint 3 bis 5 Werktage. Das gilt für Einzelstücke, Shop-Bestellungen und Muster, innerhalb Deutschlands wie ins Ausland. Serien sind 5 bis 7 Werktage nach Freigabe des Korrekturabzugs fertig, den Termin stimmen wir mit dir ab. Der Versand mit DHL kostet innerhalb Deutschlands 4,90 € und ins Ausland 9,90 €, ab 500 € Warenwert (brutto) ist er kostenlos.' },
 ];
 const ld = [
   { '@context': 'https://schema.org', '@type': 'Service', name: 'Textildruck Oberhausen', serviceType: 'Textildruck, DTF-Druck, DTG-Druck', provider: { '@id': `${site.url}/#organization` }, areaServed: ['Oberhausen', 'Essen', 'Duisburg', 'Mülheim an der Ruhr', 'Bottrop', 'Gelsenkirchen', 'Ruhrgebiet'], url: `${site.url}/textildruck-oberhausen` },
@@ -111,7 +111,7 @@ const ld = [
         {[
           { icon: 'users', t: 'Vereine und Teams', d: 'Trikots und Trainingsshirts mit Namen und Nummern, Fanartikel und Vereins-Hoodies, vom Fußballverein bis zur Karnevalsgesellschaft. Staffelpreise gibt es ab 10 Stück.', href: '/fuer/sportvereine', cta: 'Mehr für Vereine' },
           { icon: 'buildings', t: 'Firmen und Handwerk', d: 'Polos, Hoodies und Workwear mit Logo für Betriebe aus Oberhausen, Essen und Duisburg. Eigene Arbeitskleidung kannst du zum Bedrucken vorbeibringen.', href: '/fuer/handwerksbetriebe', cta: 'Mehr für Betriebe' },
-          { icon: 'stack', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen. Sammelbestellung, ein Liefertermin. Vor dem Druck bekommst du einen Korrekturabzug zur Freigabe.', href: '/fuer/abschlussklassen', cta: 'Mehr für Abschlussklassen' },
+          { icon: 'stack', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen. Eine Sammelbestellung für die ganze Stufe. Vor dem Druck bekommst du einen Korrekturabzug zur Freigabe.', href: '/fuer/abschlussklassen', cta: 'Mehr für Abschlussklassen' },
           { icon: 't-shirt', t: 'Einzelstücke', d: 'Geschenk, Junggesellenabschied, eigenes Label. Ein Shirt reicht: Motiv hochladen, in der Regel nach 1 bis 3 Werktagen fertig.', href: '/fuer/jga-und-feiern', cta: 'Mehr für Feiern' },
         ].map((b, i) => (
           <a class={`feat feat-link reveal reveal-d${i}`} href={b.href}>

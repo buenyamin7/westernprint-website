@@ -281,7 +281,7 @@ export const staedte: Stadt[] = [
     title: 'Abschluss-Hoodies und Vereinsshirts bedrucken in Gelsenkirchen',
     description: 'Abschluss-Hoodies mit Namensliste, Vereinsshirts und Kita-Shirts für Gelsenkirchen. Gedruckt in Oberhausen, rund 20 km über die A42. Ab 1 Stück, Klassenpreis ab 10 Stück, Design für Abschlussklassen gratis.',
     eyebrow: 'Textildruck für Gelsenkirchen',
-    h1: "Abschluss-Hoodies und Vereinsshirts für Gelsenkirchen. <span class='hl'>Eine Liste, ein Paket, ein Termin.</span>",
+    h1: "Abschluss-Hoodies und Vereinsshirts für Gelsenkirchen. <span class='hl'>Eine Liste, ein Paket, eine Rechnung.</span>",
     lede: 'Für Schulen, Kitas und Vereine aus Gelsenkirchen druckt westernprint Hoodies und Shirts mit Motto, Namensliste oder Vereinslogo. Die Werkstatt in Oberhausen liegt rund 20 km entfernt, die Sammelbestellung kommt in einem Paket.',
     image: '/img/streetwear-group.jpg',
     imageAlt: 'Vier junge Leute in Oversize-Hoodies, wie eine Abschlussstufe',

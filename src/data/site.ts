@@ -61,7 +61,7 @@ export const nav: NavItem[] = [
         { label: 'Verfahren vergleichen', href: '/druckverfahren#vergleich', hint: 'Welches Verfahren wofür?' },
       ] },
       { title: 'Auftragsarten', items: [
-        { label: 'Großauflagen ab 50 Stück', href: '/grossauflagen', hint: 'Staffelpreise, Korrekturabzug, fester Liefertermin' },
+        { label: 'Großauflagen ab 50 Stück', href: '/grossauflagen', hint: 'Staffelpreise, Korrekturabzug, Termin nach Absprache' },
         { label: 'Textildruck Oberhausen', href: '/textildruck-oberhausen', hint: 'Vor Ort im Ruhrgebiet, Abholung möglich' },
         { label: 'Textildruck Ruhrgebiet', href: '/textildruck-ruhrgebiet', hint: 'Essen, Duisburg, Mülheim, Bottrop, Gelsenkirchen' },
         { label: 'Textilien und Marken', href: '/textilien', hint: 'Stanley/Stella, Stedman, BYB, Urban Classics' },
@@ -69,7 +69,7 @@ export const nav: NavItem[] = [
         { label: 'Muster anfragen', href: '/kontakt', hint: 'Ein Stück mit deinem Motiv testen, ab 1 Stück' },
       ] },
     ],
-    cta: { label: 'Angebot in 24 Stunden', href: '/kontakt', text: 'Motiv und Stückzahl schicken, wir antworten mit festem Preis und Liefertermin.' },
+    cta: { label: 'Angebot in 24 Stunden', href: '/kontakt', text: 'Motiv und Stückzahl schicken, wir antworten mit festem Preis. Den Termin stimmen wir mit dir ab.' },
   },
   {
     label: 'Print-on-Demand', href: '/print-on-demand',
@@ -141,7 +141,7 @@ export const faqs = [
   },
   {
     q: 'Wie schnell bekomme ich ein Angebot?',
-    a: 'Innerhalb von 24 Stunden an Werktagen, meist schneller. Du bekommst einen festen Preis, einen Korrekturabzug mit deinem Motiv auf dem Textil und einen Liefertermin.',
+    a: 'Innerhalb von 24 Stunden an Werktagen, meist schneller. Du bekommst einen festen Preis und einen Korrekturabzug mit deinem Motiv auf dem Textil. Den Termin stimmen wir mit dir ab.',
   },
   {
     q: 'Kann ich eigene Textilien anliefern?',

@@ -55,7 +55,7 @@ const nah: Stadt[] = [
 ];
 const weiter: Stadt[] = [
   { c: 'Gelsenkirchen', id: 'gelsenkirchen',
-    d: 'Gelsenkirchen liegt rund 20 km entfernt, der Weg führt über die A42. Für Schulen aus Gelsenkirchen druckt westernprint Abi-Shirts und Abschluss-Hoodies mit allen Namen, als Sammelbestellung mit einem Liefertermin. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig und kommt per DHL, Abholung in Oberhausen geht auch.',
+    d: 'Gelsenkirchen liegt rund 20 km entfernt, der Weg führt über die A42. Für Schulen aus Gelsenkirchen druckt westernprint Abi-Shirts und Abschluss-Hoodies mit allen Namen, als Sammelbestellung für die ganze Stufe. Die Serie ist 5 bis 7 Werktage nach Freigabe fertig und kommt per DHL, Abholung in Oberhausen geht auch.',
     l: { href: '/textildruck-gelsenkirchen', t: 'Textildruck in Gelsenkirchen' } },
   { c: 'Gladbeck', id: 'gladbeck',
     d: `Bis Gladbeck sind es rund 21 km. Ein einzelnes T-Shirt Basic mit einem Druck kostet ${nb('T-Shirt Basic', 1)}, Stand ${PREIS_STAND}, und ist in der Regel in 1 bis 3 Werktagen fertig. Die Abholung in Oberhausen ist kostenlos, Versand per DHL ist ebenso möglich.`,
@@ -184,7 +184,7 @@ const ld = [
         {[
           { icon: 'users', t: 'Vereine und Teams', d: 'Trikots mit Namen und Nummern, Trainingsshirts, Fanartikel. Fußball, Kampfsport, Karneval, Schützen.', href: '/fuer/sportvereine' },
           { icon: 'buildings', t: 'Betriebe und Handwerk', d: 'Polos, Hoodies und Workwear mit Logo. Auch auf eure eigene Kleidung gedruckt.', href: '/fuer/handwerksbetriebe' },
-          { icon: 'graduation-cap', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen. Eine Sammelbestellung, ein Liefertermin.', href: '/fuer/abschlussklassen' },
+          { icon: 'graduation-cap', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen. Eine Sammelbestellung für die ganze Stufe.', href: '/fuer/abschlussklassen' },
           { icon: 'confetti', t: 'Feiern und Einzelstücke', d: 'Junggesellenabschied, Geburtstag, Geschenk. Ein Shirt reicht, keine Mindestmenge.', href: '/fuer/jga-und-feiern' },
         ].map((b, i) => (
           <a class={`feat feat-link reveal reveal-d${i}`} href={b.href}>

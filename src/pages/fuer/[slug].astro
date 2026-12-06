@@ -21,7 +21,7 @@ const rel = [...related, ...more];
 const stepIcons = ['chat-circle-dots', 'file-text', 'package'];
 const genericSteps = [
   { t: 'Anfrage senden', d: 'Motiv, Textil, Stückzahl und Wunschtermin. Per Formular, WhatsApp oder Mail, auch als Skizze oder Foto.' },
-  { t: 'Angebot in 24 Stunden', d: 'Fester Stückpreis, Korrekturabzug mit eurem Motiv auf dem Textil, verbindlicher Liefertermin. Ihr gebt frei.' },
+  { t: 'Angebot in 24 Stunden', d: 'Fester Stückpreis und Korrekturabzug mit eurem Motiv auf dem Textil. Den Termin stimmen wir mit euch ab, ihr gebt frei.' },
   { t: 'Druck und Lieferung', d: 'Produktion in Oberhausen, jedes Teil geprüft. Versand mit DHL, sortiert nach Größe, oder Abholung.' },
 ];
 const steps = (z.steps && z.steps.length === 3 ? z.steps : genericSteps).map((st, i) => ({ ...st, icon: stepIcons[i] }));
