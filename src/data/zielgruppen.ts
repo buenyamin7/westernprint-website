@@ -18,6 +18,15 @@ const OB = 'aus Oberhausen, Lieferung ins ganze Ruhrgebiet (Essen, Duisburg, Mü
 // Nur auf wenigen Seiten im Intro, sonst endet jedes Intro mit einem eigenen Satz zu Oberhausen und Versand.
 const LIEFERUNG = 'Geliefert wird ins ganze Ruhrgebiet, nach Düsseldorf und deutschlandweit. Die Abholung in Oberhausen ist kostenlos.';
 
+// Regeln des Inhabers für alle Texte in dieser Datei (Stand 06.12.2026), wie in staedte.ts und produktseiten.ts:
+// - Keine Stickerei anbieten, auch nicht über einen Partner. Antwort: Stickerei bieten wir nicht an, Logos drucken wir per DTF.
+// - Grafikarbeit (Logo aufbereiten oder nachzeichnen, freistellen, Schriftzug setzen) nie "kostenlos" nennen,
+//   sondern: "den Preis dafür nennen wir im Angebot". Kostenlos ist nur die Prüfung einer Datei.
+//   Einzige Ausnahme: Abschlussklassen, dort ist das Design gratis.
+// - Kein fester, verbindlicher oder im Angebot zugesagter Liefertermin, kein "pünktlich zum ...".
+//   Erlaubt: "Termin nach Absprache", die Produktionszeit (Serien 5 bis 7 Werktage nach Freigabe),
+//   "nennt uns euren Termin, wir sagen ehrlich, was bis wann geht".
+
 export const zielgruppen: Zielgruppe[] = [
   { slug: 'abschlussklassen', name: 'Abschlussklassen', group: 'Schule & Bildung',
     title: 'Abishirts bedrucken lassen in Oberhausen und im Ruhrgebiet', description: 'Abishirts, Abschluss-Hoodies und Klassen-Shirts mit allen Namen auf dem Rücken. Klassenpreise ab 20 Stück, Korrekturabzug, Termin nach Absprache. Druckerei in Oberhausen.',
