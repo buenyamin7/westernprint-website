@@ -21,6 +21,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
       <span class="eyebrow">Für wen wir drucken</span>
       <h1>Jede Gruppe hat ihr <span class="hl">eigenes Shirt</span></h1>
       <p class="lede">Abschlussklasse, Verein, Moschee, Handwerksbetrieb, Restaurant, Festival, Band: Hier findest du, was wir für deine Gruppe drucken, mit typischen Produkten, Ablauf und Antworten auf die häufigsten Fragen.</p>
+      <p class="oft">Oft gesucht: <a href="/fuer/vereine-und-ehrenamt">Vereinskleidung bedrucken</a>, <a href="/fuer/sportvereine">Teamshirts und Trikots</a>, <a href="/fuer/firmen-und-buero">Firmenkleidung mit Logo</a>, <a href="/fuer/handwerksbetriebe">Arbeitskleidung mit Firmenlogo</a>, <a href="/fuer/abschlussklassen">Abishirts und Abschluss-Hoodies</a> und <a href="/grossauflagen">Großauflagen ab 50 Stück</a>.</p>
     </div>
   </section>
   {groups.map((g) => (
@@ -34,5 +35,7 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
 </Base>
 <style>
   .head { padding-top: clamp(56px, 8vw, 100px); } .head .lede { margin-top: 18px; }
+  .head .oft { margin-top: 14px; color: var(--text-2); font-size: 15.5px; max-width: 80ch; }
+  .head .oft a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
   .group { padding-bottom: 0; } .group h2 { margin-bottom: 18px; }
 </style>

@@ -56,7 +56,7 @@ function letzteAktualisierung(): string {
 // Neue Seite in der Sitemap? Hier eine Zeile ergänzen. /sample ist noindex und fehlt deshalb.
 const SEITEN: [string, string][] = [
   ['/textildruck-oberhausen', 'Textildruck in Oberhausen: Adresse, Abholung und Ablauf vor Ort'],
-  ['/textildruck-ruhrgebiet', 'Textildruck im Ruhrgebiet: Entfernung und Lieferung für Essen, Duisburg, Mülheim, Bottrop und weitere Städte'],
+  ['/textildruck-ruhrgebiet', 'Textildruck im Ruhrgebiet und in NRW: Entfernung und Lieferung für Essen, Duisburg, Mülheim, Bottrop und weitere Städte'],
   // Eigene Stadtseiten der Nachbarstädte (src/pages/textildruck-[stadt].astro, Texte in src/data/staedte.ts).
   ...staedte.map((st): [string, string] => [`/textildruck-${st.slug}`, `Textildruck für ${st.name}: ${st.llms}`]),
   ['/', 'Startseite'],
@@ -64,7 +64,7 @@ const SEITEN: [string, string][] = [
   // Produktseiten mit Staffelpreisen (src/pages/[produkt]-bedrucken-lassen.astro, Texte in src/data/produktseiten.ts).
   ...produktseiten.map((pr): [string, string] => [`/${pr.slug}-bedrucken-lassen`, `${pr.name} bedrucken lassen: ${pr.llms}`]),
   ['/druckverfahren', 'Druckverfahren: DTF, DTG und Sublimation im Vergleich, Ausstattung der Produktion'],
-  ['/grossauflagen', 'Großauflagen: Textildruck ab 50 Stück'],
+  ['/grossauflagen', 'Großauflagen: Textildruck ab 50 Stück mit Staffelpreisen'],
   ['/textilien', 'Textilien: Sortiment und Marken'],
   ['/print-on-demand', 'Print-on-Demand: Fulfillment für Shopify-Shops'],
   ['/etsy-print-on-demand', 'Print-on-Demand für Etsy: Bestellungen aus Etsy-Shops drucken und neutral an die Käufer versenden, Etsy-Anbindung in Arbeit'],

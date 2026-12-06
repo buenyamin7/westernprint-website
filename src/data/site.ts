@@ -62,8 +62,8 @@ export const nav: NavItem[] = [
       ] },
       { title: 'Auftragsarten', items: [
         { label: 'Großauflagen ab 50 Stück', href: '/grossauflagen', hint: 'Staffelpreise, Korrekturabzug, fester Liefertermin' },
-        { label: 'Textildruck Oberhausen', href: '/textildruck-oberhausen', hint: 'Vor Ort im Ruhrgebiet, Abholung möglich' },
-        { label: 'Textildruck Ruhrgebiet', href: '/textildruck-ruhrgebiet', hint: 'Essen, Duisburg, Mülheim, Bottrop, Gelsenkirchen' },
+        { label: 'Textildruck Oberhausen', href: '/textildruck-oberhausen', hint: 'Eigene Druckerei vor Ort, Abholung möglich' },
+        { label: 'Textildruck Ruhrgebiet und NRW', href: '/textildruck-ruhrgebiet', hint: 'Essen, Duisburg, Mülheim, Bottrop, Gelsenkirchen' },
         { label: 'Textilien und Marken', href: '/textilien', hint: 'Stanley/Stella, Stedman, BYB, Urban Classics' },
         { label: 'Was kostet Textildruck?', href: '/was-kostet-textildruck', hint: 'Preisbeispiele für 1, 10, 50, 100 und 200 Stück' },
         { label: 'Muster anfragen', href: '/kontakt', hint: 'Ein Stück mit deinem Motiv testen, ab 1 Stück' },
@@ -101,8 +101,8 @@ export const nav: NavItem[] = [
         { label: 'Hochschulen', href: '/fuer/hochschulen-und-fachschaften' },
       ] },
       { title: 'Vereine & Gemeinden', items: [
+        { label: 'Vereine und Vereinskleidung', href: '/fuer/vereine-und-ehrenamt' },
         { label: 'Sportvereine und Teams', href: '/fuer/sportvereine' },
-        { label: 'Vereine und Ehrenamt', href: '/fuer/vereine-und-ehrenamt' },
         { label: 'Feuerwehr und Rettung', href: '/fuer/feuerwehr-und-rettungsdienst' },
         { label: 'Kirchen, Moscheen, Kultur', href: '/fuer/moscheen-und-kulturvereine' },
       ] },

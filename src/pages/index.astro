@@ -204,7 +204,7 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
             </li>
           ))}
         </ul>
-        <div class="about-links reveal"><a href="/ueber-uns" class="btn btn-secondary">Mehr über uns</a> <a href="/textildruck-oberhausen" class="btn btn-secondary">Textildruck in Oberhausen</a></div>
+        <div class="about-links reveal"><a href="/ueber-uns" class="btn btn-secondary">Mehr über uns</a> <a href="/textildruck-oberhausen" class="btn btn-secondary">Textildruck in Oberhausen</a> <a href="/textildruck-ruhrgebiet" class="btn btn-secondary">Textildruck im Ruhrgebiet und in NRW</a></div>
       </div>
     </div>
   </section>
@@ -215,10 +215,11 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
       <div class="section-head reveal">
         <h2>Für wen wir drucken</h2>
         <p>Vom Vereinstrikot bis zur Firmenjacke. Sag uns, was du brauchst, wir sagen dir, was hält. <a href="/fuer" class="accent">Alle Gruppen ansehen</a>, von Abschlussklasse bis Moscheegemeinde.</p>
+        <p class="oft">Oft gefragt: <a href="/fuer/vereine-und-ehrenamt" class="accent">Vereinskleidung bedrucken</a>, <a href="/fuer/sportvereine" class="accent">Teamshirts und Trikots</a>, <a href="/fuer/firmen-und-buero" class="accent">Firmenkleidung mit Logo</a>, <a href="/fuer/handwerksbetriebe" class="accent">Arbeitskleidung mit Firmenlogo</a> und <a href="/grossauflagen" class="accent">Großauflagen ab 50 Stück</a>.</p>
       </div>
     </div>
     <Tiles items={[
-      { href: '/fuer/sportvereine', img: '/img/vereinskleidung-trikots.jpg', pos: 'center 55%', t: 'Vereine und Teams', d: 'Trikots, Trainingsshirts, Fan-Merch mit Namen und Nummern. Mischgrößen ohne Aufpreis.' },
+      { href: '/fuer/vereine-und-ehrenamt', img: '/img/vereinskleidung-trikots.jpg', pos: 'center 55%', t: 'Vereine und Teams', d: 'Vereinskleidung, Teamshirts und Trikots mit Logo, Namen und Nummern. Mischgrößen ohne Aufpreis.' },
       { href: '/fuer/firmen-und-buero', img: '/img/firmen-polos-buero.jpg', pos: 'center 50%', t: 'Firmen und Büro', d: 'Polos, Hemden, Hoodies und Softshell mit Logo. Größenliste, einzeln nachbestellbar.' },
       { href: '/fuer/abschlussklassen', img: '/img/streetwear-group.jpg', pos: 'center 30%', t: 'Events und Abschluss', d: 'Abishirts, JGA, Festival-Crew. Ein Motiv, viele Größen, fester Termin.' },
       { href: '/fuer/restaurants-und-cafes', img: '/img/gastro-schuerzen-cafe.jpg', pos: 'center 50%', t: 'Gastro und Hotels', d: 'Schürzen, Shirts und Polos fürs Team. Einheitlich, waschfest, Nachschub in 1 bis 3 Werktagen.' },
@@ -346,6 +347,7 @@ const aboutSizes = '(max-width: 900px) 100vw, (max-width: 1210px) 545px, 45vw';
   .about-text { align-self: center; padding: clamp(56px, 8vw, 120px) max(24px, calc((100vw - var(--container)) / 2 + 24px)) clamp(56px, 8vw, 120px) clamp(32px, 5vw, 80px); }
   .about-text .muted { margin-top: 16px; max-width: 58ch; }
   .about-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .einsatz .oft { margin-top: 10px; font-size: 15px; }
   .usps { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 24px; margin: 32px 0; }
   .usps li { display: flex; gap: 14px; align-items: flex-start; }
   .usps li div:last-child { display: flex; flex-direction: column; gap: 2px; font-size: 14.5px; }
