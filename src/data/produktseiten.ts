@@ -119,7 +119,7 @@ export const produktseiten: Produktseite[] = [
     zielgruppen: [
       { icon: 'graduation-cap', t: 'Abschlussklassen', d: `Motto vorne, alle Namen hinten, Mischgrößen ohne Aufpreis. Für Abschlussklassen gibt es eigene Klassenpreise ab ${KLASSENPREIS_AB} Stück mit Druck vorne und hinten, zum Beispiel ${abschlussEuro(abschlussHoodie.preisAb10)} € brutto für den Classic Hoodie. Das Design ist dort kostenlos.`, href: '/fuer/abschlussklassen', cta: 'Abschluss-Hoodies mit Klassenpreisen' },
       { icon: 'buildings', t: 'Firmen und Büro', d: 'Firmenlogo auf der Brust, auf Wunsch Claim oder Webadresse auf dem Rücken. Größenliste pro Person, einzeln nachbestellbar, Rechnung mit ausgewiesener Umsatzsteuer.', href: '/fuer/firmen-und-buero', cta: 'Firmenkleidung mit Logo' },
-      { icon: 'users', t: 'Vereine und Teams', d: 'Vereins-Hoodies mit Logo, Sponsor, Namen und Nummern, jedes Teil einzeln nach eurer Liste. Die Rechnung geht an den Verein.', href: '/fuer/sportvereine', cta: 'Vereinskleidung mit Namen' },
+      { icon: 'users', t: 'Vereine und Teams', d: 'Vereins-Hoodies mit Logo, Sponsor, Namen und Nummern, jedes Teil einzeln nach eurer Liste. Die Rechnung geht an den Verein.', href: '/fuer/vereine-und-ehrenamt', cta: 'Vereinskleidung bedrucken' },
       { icon: 'backpack', t: 'Schulen und Hochschulen', d: 'Hoodies fürs Kollegium, die Klassenfahrt, den Jahrgang oder die Fachschaft, in Größen von 0 Monaten bis 5XL. Rechnung an Schule, Förderverein oder Fachschaft.', href: '/fuer/hochschulen-und-fachschaften', cta: 'Hoodies für Fachschaften' },
     ],
     zusatz: ['Großer Rückendruck statt Brustdruck', 'Zweite Druckseite', 'Namen und Rückennummern', 'Nackenprint', 'Ärmeldruck'],
@@ -159,7 +159,7 @@ export const produktseiten: Produktseite[] = [
     zielgruppenText: 'Vom Firmenshirt bis zum Sponsorenlauf: eine Größenliste, ein Korrekturabzug, ein Paket. Für jede Gruppe gibt es eine eigene Seite mit Ablauf und Antworten.',
     zielgruppen: [
       { icon: 'wrench', t: 'Firmen und Handwerk', d: 'Firmenlogo auf Brust oder Rücken, Telefonnummer oder Webadresse dazu. Einzeln nachbestellbar für neue Mitarbeitende, eigene Arbeitskleidung könnt ihr anliefern.', href: '/fuer/handwerksbetriebe', cta: 'Arbeitskleidung mit Firmenlogo' },
-      { icon: 'users', t: 'Vereine und Teams', d: `Vereinslogo, Sponsor, Namen und Rückennummern, jedes Teil einzeln nach Liste. Namen und Nummern kosten ${zusatzNb('Namen und Rückennummern')} pro Teil. Der Druck hält auch auf Funktionsware aus Polyester.`, href: '/fuer/sportvereine', cta: 'Trikots und Vereinsshirts' },
+      { icon: 'users', t: 'Vereine und Teams', d: `Vereinslogo, Sponsor, Namen und Rückennummern, jedes Teil einzeln nach Liste. Namen und Nummern kosten ${zusatzNb('Namen und Rückennummern')} pro Teil. Der Druck hält auch auf Funktionsware aus Polyester.`, href: '/fuer/sportvereine', cta: 'Teamshirts und Trikots' },
       { icon: 'backpack', t: 'Kitas und Schulen', d: `Schul-Shirts, Kita-Abschluss und Klassenfahrt, Größen ab 0 Monaten bis 5XL, auf Wunsch mit dem Namen jedes Kindes. Für Abschlussklassen gibt es Klassenpreise mit Druck vorne und hinten, zum Beispiel ${abschlussEuro(abschlussShirt.preisAb10)} € brutto für das Classic-T.`, href: '/fuer/kitas-und-schulen', cta: 'Kita- und Schul-Shirts' },
       { icon: 'confetti', t: 'Events, Firmenlauf, Feiern', d: 'Laufshirts mit Firmenlogo und Teamname, Crew-Shirts fürs Festival, Shirts für JGA und Geburtstag. Ein Motiv, viele Größen, fester Termin.', href: '/fuer/firmenlauf-und-sponsorenlauf', cta: 'Laufshirts und Event-Shirts' },
     ],
@@ -201,7 +201,7 @@ export const produktseiten: Produktseite[] = [
     zielgruppen: [
       { icon: 'graduation-cap', t: 'Abschlussklassen', d: `Abschlusspullis mit Motto vorne und Namensliste hinten. Klassenpreis ab ${KLASSENPREIS_AB} Stück, zum Beispiel ${abschlussEuro(abschlussHoodie.preisAb10)} € brutto für den Classic Hoodie inklusive beider Drucke, Design kostenlos.`, href: '/fuer/abschlussklassen', cta: 'Abschlusspullis mit Klassenpreisen' },
       { icon: 'buildings', t: 'Firmen und Büro', d: 'Sweatshirts mit Logo fürs Team, den Messestand oder das Homeoffice-Paket. Größenliste pro Person, Rechnung mit ausgewiesener Umsatzsteuer, einzeln nachbestellbar.', href: '/fuer/firmen-und-buero', cta: 'Firmenkleidung mit Logo' },
-      { icon: 'music-notes', t: 'Chöre, Musikzüge, Ehrenamt', d: 'Ein Motiv für die ganze Gruppe, gemischte Größen ohne Aufpreis, Rechnung an den Verein. Auch kleine Mengen ab 10 Stück sind ein normaler Auftrag.', href: '/fuer/vereine-und-ehrenamt', cta: 'Kleidung für Vereine' },
+      { icon: 'music-notes', t: 'Chöre, Musikzüge, Ehrenamt', d: 'Ein Motiv für die ganze Gruppe, gemischte Größen ohne Aufpreis, Rechnung an den Verein. Auch kleine Mengen ab 10 Stück sind ein normaler Auftrag.', href: '/fuer/vereine-und-ehrenamt', cta: 'Vereinskleidung bedrucken' },
       { icon: 'student', t: 'Hochschulen und Fachschaften', d: 'Fachschafts-Pullover und Semester-Merch als Sammelbestellung per Größenliste, Nachbestellung für neue Semester mit denselben Druckdaten.', href: '/fuer/hochschulen-und-fachschaften', cta: 'Pullover für Fachschaften' },
     ],
     zusatz: ['Großer Rückendruck statt Brustdruck', 'Zweite Druckseite', 'Namen und Rückennummern', 'Nackenprint', 'Ärmeldruck'],

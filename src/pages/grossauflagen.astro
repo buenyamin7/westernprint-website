@@ -5,9 +5,14 @@ import PageHero from '../components/PageHero.astro';
 import Icon from '../components/Icon.astro';
 import ContactForm from '../components/ContactForm.astro';
 import Faq from '../components/Faq.astro';
-// Preise aus /was-kostet-textildruck (Stand 22.10.2026). Bei Änderungen dort auch hier anpassen. Brutto = netto x 1,19, kaufmännisch gerundet.
+import StaffelTabelle from '../components/StaffelTabelle.astro';
+import { nb, summeNb, zusatzNb, PREIS_STAND } from '../data/produktseiten';
+// Alle Preise kommen gerechnet aus src/data/preise.ts (Helfer in produktseiten.ts). Brutto = netto x 1,19, kaufmännisch gerundet.
 const faqs = [
-  { q: 'Ab wie vielen Stück gibt es Staffelpreise?', a: 'westernprint druckt ab 1 Stück. Staffelpreise gibt es ab 10 Stück, ab 50 Stück zählt ein Auftrag als Großauflage. Ein T-Shirt Basic (Stedman Classic-T) mit einem Druck vorne kostet bei 50 Stück 8,60 € netto (10,23 € brutto) und bei 100 Stück 7,60 € netto (9,04 € brutto) pro Stück (Stand 22.10.2026). Weitere Beispiele stehen auf der Seite „Was kostet Textildruck?“.' },
+  { q: 'Was kosten 100 bedruckte T-Shirts?', a: `100 T-Shirts Basic (Stedman Classic-T) mit einem Druck vorne kosten bei westernprint ${nb('T-Shirt Basic', 100)} pro Stück, zusammen ${summeNb('T-Shirt Basic', 100, 100)}. In Bio-Qualität (Stanley/Stella Creator 2.0) sind es ${nb('T-Shirt Bio', 100)} pro Stück. Bei 200 Stück kostet das T-Shirt Basic ${nb('T-Shirt Basic', 200)} pro Stück (Stand ${PREIS_STAND}). Einrichtungskosten gibt es nicht.` },
+  { q: 'Druckt ihr auch 500, 1.000 oder mehr Teile?', a: 'Ja. westernprint druckt auch Aufträge mit mehreren hundert oder mehreren tausend Teilen in der eigenen Produktion in Oberhausen. Die Preisliste endet bei 200 Stück, für größere Mengen bekommst du ein eigenes Angebot mit festem Stückpreis. Den Zeitplan stimmen wir vor der Freigabe mit dir ab.' },
+  { q: 'Ab wie vielen Stück gibt es Staffelpreise?', a: `westernprint druckt ab 1 Stück. Staffelpreise gibt es ab 10 Stück, ab 50 Stück zählt ein Auftrag als Großauflage. Ein T-Shirt Basic (Stedman Classic-T) mit einem Druck vorne kostet bei 50 Stück ${nb('T-Shirt Basic', 50)} und bei 100 Stück ${nb('T-Shirt Basic', 100)} pro Stück (Stand ${PREIS_STAND}). Weitere Beispiele stehen auf der Seite „Was kostet Textildruck?“.` },
+  { q: 'Wie schicke ich die Größenliste für eine Großbestellung?', a: 'Eine einfache Tabelle reicht, zum Beispiel als Excel-Datei: Textil, Farbe, Größe und Stückzahl je Zeile. Sollen Namen oder Nummern aufs Teil, kommt eine Spalte dazu.' },
   { q: 'Wie lange dauert die Produktion einer Serie?', a: 'westernprint druckt Serien in der eigenen Produktion in Oberhausen. Eine Serie ist 5 bis 7 Werktage nach deiner Freigabe des Korrekturabzugs fertig. Danach versenden wir mit DHL deutschlandweit, oder du holst die Ware kostenlos in Oberhausen ab. Express ist auf Anfrage möglich.' },
   { q: 'Bekomme ich vor dem Druck einen Korrekturabzug?', a: 'Ja. westernprint schickt dir vor dem Druck einen Korrekturabzug mit deinem Motiv auf dem Textil. Darauf siehst du die genauen Maße in Zentimetern. Gedruckt wird erst nach deiner Freigabe.' },
   { q: 'Kann ich verschiedene Größen in einer Bestellung mischen?', a: 'Ja. westernprint druckt gemischte Größen und Farben in einer Bestellung. Mischgrößen kosten keinen Aufpreis. Schick uns mit der Anfrage einfach die Größenverteilung.' },
@@ -16,10 +21,10 @@ const faqs = [
 const svcLd = { '@context': 'https://schema.org', '@type': 'Service', name: 'Textildruck Großauflagen ab 50 Stück', serviceType: 'Textildruck', provider: { '@id': 'https://westernprint.de/#organization' }, areaServed: { '@type': 'Country', name: 'Deutschland' }, url: 'https://westernprint.de/grossauflagen', offers: { '@type': 'Offer', description: 'Großauflagen ab 50 Stück, Staffelpreise ab 10 Stück, Angebot innerhalb von 24 Stunden an Werktagen, Produktion in 5 bis 7 Werktagen nach Freigabe' } };
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
-<Base title="Textildruck Großauflagen ab 50 Stück" description="Vereinsshirts, Firmenkleidung, Messe-Merch und Abi-Shirts: DTF-Druck ab 50 Stück mit Staffelpreisen. Produktion in Oberhausen, Angebot in 24 Stunden." jsonLd={[svcLd, faqLd]}>
+<Base title="Textildruck Großauflagen und Großbestellungen ab 50 Stück" description={`Textildruck in Großauflage ab 50 Stück: Staffelpreise für Vereine, Firmen und Events. T-Shirt mit Druck bei 200 Stück ab ${nb('T-Shirt Basic', 200)}. Angebot in 24 Stunden.`} jsonLd={[svcLd, faqLd]}>
   <PageHero
     eyebrow="Großauflagen"
-    title="Textildruck für Vereine, Firmen und Events. <span class='hl'>Ab 50 Stück.</span>"
+    title="Textildruck in Großauflage für Vereine, Firmen und Events. <span class='hl'>Ab 50 Stück.</span>"
     lede="westernprint druckt Shirts, Hoodies und Polos in Auflage, in der eigenen Produktion in Oberhausen. Wir liefern deutschlandweit, gesammelt oder direkt an deine Leute. Ein Ansprechpartner, ein Angebot, ein Liefertermin."
     image="/img/lager-rohware.jpg"
     imageAlt="Regal mit gefalteten Rohware-Shirts und Hoodies, davor eine Heißpresse"
@@ -33,11 +38,25 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
       </div>
     </div>
     <Tiles cols={2} items={[
-      { href: '/fuer/sportvereine', img: '/img/vereinsteam-halle.jpg', pos: 'center 40%', t: 'Vereine und Teams', d: 'Trikots, Trainingsshirts, Fanartikel mit Namen und Nummern.', cta: 'Zur Seite' },
-      { href: '#anfrage', img: '/img/werkstatt-heisspresse.jpg', pos: 'center 40%', t: 'Firmen und Corporate', d: 'Workwear, Polos und Hoodies mit Logo. Auf Wunsch mit Nachbestell-Shop.', cta: 'Anfrage' },
+      { href: '/fuer/vereine-und-ehrenamt', img: '/img/vereinsteam-halle.jpg', pos: 'center 40%', t: 'Vereine und Teams', d: 'Vereinskleidung, Teamshirts und Trikots mit Logo, Namen und Nummern.', cta: 'Zur Seite' },
+      { href: '/fuer/firmen-und-buero', img: '/img/werkstatt-heisspresse.jpg', pos: 'center 40%', t: 'Firmen und Corporate', d: 'Workwear, Polos und Hoodies mit Logo. Auf Wunsch mit Nachbestell-Shop.', cta: 'Zur Seite' },
       { href: '/fuer/messen-und-aussteller', img: '/img/workwear-stange.jpg', pos: 'center 45%', t: 'Messen und Aussteller', d: 'Polos, Hemden und Softshell mit Logo, termingerecht zum Aufbau, Express auf Anfrage.', cta: 'Zur Seite' },
-      { href: '#anfrage', img: '/img/packtisch.jpg', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen auf dem Rücken.', cta: 'Anfrage' },
+      { href: '/fuer/abschlussklassen', img: '/img/packtisch.jpg', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen auf dem Rücken.', cta: 'Zur Seite' },
     ]} rows="clamp(260px, 24vw, 360px)" />
+  </section>
+
+  <section class="section-tight" id="staffelpreise">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Staffelpreise für Großauflagen</h2>
+        <p>Stückpreise für 50, 100 und 200 Teile mit einem Druck vorne, Textil inklusive. Für größere Mengen, zum Beispiel 500 oder 2.000 Teile, rechnen wir den Stückpreis für deinen Auftrag einzeln aus.</p>
+      </div>
+      <StaffelTabelle
+        produkte={['T-Shirt Basic', 'T-Shirt Bio', 'Poloshirt', 'Sweatshirt', 'Hoodie', 'Softshelljacke']}
+        mengen={[50, 100, 200]}
+        hinweis={`Großer Rückendruck statt Brustdruck: ${zusatzNb('Großer Rückendruck')} pro Teil. Zweite Druckseite: ${zusatzNb('Zweite Druckseite')} pro Teil.`}
+      />
+    </div>
   </section>
 
   <section class="section-tight info-section">
@@ -55,6 +74,21 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
       <div class="reveal reveal-d1">
         <img src="/img/packtisch.jpg" alt="Fertig bedruckte Shirts auf dem Packtisch, bereit für den Versand" width="1448" height="1086" loading="lazy" class="info-img" />
       </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>So läuft eine Großbestellung ab</h2>
+      </div>
+      <ol class="ablauf">
+        <li class="reveal"><span class="no">1</span><h3>Anfrage mit Liste</h3><p>Motiv, Textil, Stückzahl und Wunschtermin. Die Größenverteilung kommt als einfache Tabelle, eine Excel-Datei reicht.</p></li>
+        <li class="reveal reveal-d1"><span class="no">2</span><h3>Angebot in 24 Stunden</h3><p>An Werktagen bekommst du innerhalb von 24 Stunden ein Angebot mit festem Stückpreis für deine Menge.</p></li>
+        <li class="reveal reveal-d2"><span class="no">3</span><h3>Korrekturabzug und Freigabe</h3><p>Der Korrekturabzug zeigt das Motiv auf dem Textil, mit Maßen in Zentimetern. Wer vorher ein Muster in der Hand haben will, bestellt ein Einzelstück vorab.</p></li>
+        <li class="reveal reveal-d3"><span class="no">4</span><h3>Druck und Lieferung</h3><p>Gedruckt wird in der eigenen Produktion in Oberhausen. Die Ware kommt nach Größen sortiert per DHL, gesammelt an eine Adresse oder aufgeteilt auf mehrere Standorte.</p></li>
+      </ol>
+      <p class="more muted reveal">Mehr zu einzelnen Gruppen: <a href="/fuer/vereine-und-ehrenamt">Vereinskleidung bedrucken</a>, <a href="/fuer/sportvereine">Teamshirts und Trikots</a>, <a href="/fuer/firmen-und-buero">Firmenkleidung mit Logo</a>, <a href="/fuer/handwerksbetriebe">Arbeitskleidung mit Firmenlogo</a>, <a href="/fuer/abschlussklassen">Abi-Shirts und Abschluss-Hoodies</a>, <a href="/fuer/firmenlauf-und-sponsorenlauf">Laufshirts für den Firmenlauf</a> und <a href="/textildruck-ruhrgebiet">Textildruck im Ruhrgebiet und in NRW</a>.</p>
     </div>
   </section>
 
@@ -85,5 +119,13 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
   .info-img { border-radius: 20px; border: 1px solid var(--line); aspect-ratio: 4 / 3; object-fit: cover; box-shadow: 0 40px 80px -40px rgba(0,0,0,0.8), 0 0 60px -30px color-mix(in srgb, var(--accent) 50%, transparent); }
   .form-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 48px; align-items: start; }
   .form-grid .muted { margin-top: 14px; max-width: 44ch; }
-  @media (max-width: 900px) { .info-grid, .form-grid { grid-template-columns: 1fr; } }
+  .ablauf { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(20px, 3vw, 36px); counter-reset: none; }
+  .ablauf li { display: grid; gap: 8px; align-content: start; padding-top: 20px; border-top: 1px solid var(--line-strong); }
+  .ablauf .no { width: 34px; height: 34px; border-radius: 999px; display: grid; place-items: center; background: var(--accent); color: var(--accent-ink); font-family: var(--font-display); font-weight: 800; font-size: 15px; }
+  .ablauf h3 { font-size: 18px; margin-top: 6px; }
+  .ablauf p { color: var(--text-2); font-size: 15px; }
+  .more { margin-top: clamp(24px, 3vw, 36px); max-width: 90ch; font-size: 15px; }
+  .more a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 900px) { .info-grid, .form-grid { grid-template-columns: 1fr; } .ablauf { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 520px) { .ablauf { grid-template-columns: 1fr; } }
 </style>

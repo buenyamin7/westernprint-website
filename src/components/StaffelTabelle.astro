@@ -1,0 +1,44 @@
+---
+// Staffelpreise als Tabelle, gerechnet aus src/data/preise.ts (über die Helfer in produktseiten.ts).
+// produkte: Name der Tabelle in preise.ts ohne Klammer, z. B. 'T-Shirt Basic'. mengen: Staffeln, die es dort gibt (1, 10, 50, 100, 200).
+// Fehlt ein Produkt oder eine Staffel, bricht der Build ab. Netto steht groß, brutto klein darunter (netto x 1,19, kaufmännisch gerundet).
+import { nettoPreis, brutto, modellText, PREIS_STAND } from '../data/produktseiten';
+interface Props { produkte: string[]; mengen: number[]; hinweis?: string }
+const { produkte, mengen, hinweis } = Astro.props;
+const zeilen = produkte.map((p) => ({ name: p, modell: modellText(p), preise: mengen.map((m) => nettoPreis(p, m)) }));
+---
+<div class="table-wrap reveal">
+  <table class="staffel" style={`--cols:${mengen.length > 3 ? 2 : mengen.length}`}>
+    <thead><tr><th scope="col">Textil mit einem Druck</th>{mengen.map((m) => <th scope="col">{m} Stück</th>)}</tr></thead>
+    <tbody>
+      {zeilen.map((z) => (
+        <tr><th scope="row"><strong>{z.name}</strong><span>{z.modell}</span></th>{z.preise.map((p, i) => <td data-m={`${mengen[i]} Stück`}><strong>{p}</strong><span>{brutto(p)} brutto</span></td>)}</tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="muted staffel-note">Preis pro Stück, netto zzgl. 19 % MwSt., darunter brutto. Ein Druck vorne, Textil inklusive, keine Einrichtungskosten. Stand {PREIS_STAND}. {hinweis} <a class="accent" href="/was-kostet-textildruck">Alle Preisbeispiele</a></p>
+
+<style>
+  .table-wrap { overflow-x: auto; border-top: 1px solid var(--line-strong); }
+  .staffel { width: 100%; border-collapse: collapse; min-width: 560px; font-size: 15px; }
+  .staffel th, .staffel td { padding: 14px 16px 14px 0; text-align: right; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .staffel thead th { font-weight: 600; font-size: 13.5px; color: var(--text-3); white-space: nowrap; }
+  .staffel thead th:first-child, .staffel tbody th { text-align: left; }
+  .staffel tbody th, .staffel td { display: table-cell; }
+  .staffel tbody th strong, .staffel td strong { display: block; font-size: 15.5px; color: var(--text); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .staffel tbody th span, .staffel td span { display: block; margin-top: 2px; font-size: 13px; font-weight: 400; color: var(--text-3); font-variant-numeric: tabular-nums; }
+  .staffel td span { white-space: nowrap; }
+  .staffel-note { margin-top: 14px; font-size: 13px; max-width: 90ch; }
+  /* Schmale Bildschirme: jede Zeile wird ein Block, die Stückzahl steht über dem Preis. Kein seitliches Scrollen. */
+  @media (max-width: 640px) {
+    .table-wrap { overflow-x: visible; }
+    .staffel { display: block; min-width: 0; }
+    .staffel thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .staffel tbody { display: block; }
+    .staffel tr { display: grid; grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr)); gap: 12px 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .staffel tbody th { display: block; grid-column: 1 / -1; padding: 0; border: 0; }
+    .staffel td { display: block; padding: 0; border: 0; text-align: left; }
+    .staffel td::before { content: attr(data-m); display: block; margin-bottom: 2px; font-size: 12.5px; color: var(--text-3); }
+  }
+</style>

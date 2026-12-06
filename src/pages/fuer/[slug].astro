@@ -5,6 +5,7 @@ import Icon from '../../components/Icon.astro';
 import Faq from '../../components/Faq.astro';
 import ContactForm from '../../components/ContactForm.astro';
 import Tiles from '../../components/Tiles.astro';
+import StaffelTabelle from '../../components/StaffelTabelle.astro';
 import { site } from '../../data/site';
 import { zielgruppen } from '../../data/zielgruppen';
 
@@ -79,6 +80,18 @@ const ld = [
     </div>
   </section>
 
+  {z.preisTabelle && (
+    <section class="section-tight preis-section">
+      <div class="container">
+        <div class="offer-head">
+          <h2>{z.preisTabelle.h}</h2>
+          {z.preisTabelle.text && <p class="muted">{z.preisTabelle.text}</p>}
+        </div>
+        <StaffelTabelle produkte={z.preisTabelle.produkte} mengen={z.preisTabelle.mengen} hinweis={z.preisTabelle.hinweis} />
+      </div>
+    </section>
+  )}
+
   <section class="section steps-section">
     <div class="container">
       <div class="steps-head">
@@ -109,6 +122,19 @@ const ld = [
         ))}
       </div>
     </section>
+  )}
+
+  {z.links && z.links.items.length > 0 && (
+    <nav class="section-tight zg-links" aria-label={z.links.h}>
+      <div class="container">
+        <h2>{z.links.h}</h2>
+        <ul class="link-list">
+          {z.links.items.map((l) => (
+            <li><a href={l.href}><span class="link-text"><strong>{l.t}</strong>{l.d && <span>{l.d}</span>}</span><Icon name="arrow-right" size={16} weight="bold" /></a></li>
+          ))}
+        </ul>
+      </div>
+    </nav>
   )}
 
   <Faq items={z.faqs} title={`Fragen und Antworten für ${z.name}`} />
@@ -176,5 +202,13 @@ const ld = [
   .extra { display: grid; gap: 10px; align-content: start; padding-top: 20px; border-top: 1px solid var(--line-strong); }
   .extra h2 { font-size: clamp(1.15rem, 1.6vw, 1.35rem); text-wrap: balance; }
   .extra p { color: var(--text-2); font-size: 15.5px; max-width: 62ch; }
+  .zg-links h2 { font-size: clamp(1.3rem, 2vw, 1.7rem); margin-bottom: clamp(16px, 2vw, 24px); }
+  .link-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 clamp(24px, 3vw, 40px); border-top: 1px solid var(--line-strong); }
+  .link-list a { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); color: var(--text); }
+  .link-list .link-text { display: grid; gap: 3px; }
+  .link-list .link-text strong { font-size: 15.5px; font-weight: 600; }
+  .link-list .link-text span { color: var(--text-2); font-size: 14px; }
+  .link-list a :global(svg) { color: var(--accent); flex: none; transition: transform 0.3s var(--ease); }
+  .link-list a:hover strong { color: var(--accent); } .link-list a:hover :global(svg) { transform: translateX(4px); }
   @media (max-width: 900px) { .zg-intro, .zg-form { grid-template-columns: minmax(0, 1fr); } }
 </style>

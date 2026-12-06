@@ -62,7 +62,7 @@ const weiter: Stadt[] = [
     l: { href: '/was-kostet-textildruck', t: 'Alle Preisbeispiele' } },
   { c: 'Moers', id: 'moers',
     d: 'Moers liegt rund 25 km westlich von Oberhausen, verbunden über die A42. Für Vereine aus Moers druckt westernprint Shirts, Polos und Hoodies auch in kleinen Mengen, die Rechnung geht auf Wunsch an den Verein. Staffelpreise gibt es ab 10 Stück, die Serie ist 5 bis 7 Werktage nach Freigabe fertig und kommt per DHL.',
-    l: { href: '/fuer/vereine-und-ehrenamt', t: 'Kleidung für Vereine und Ehrenamt' } },
+    l: { href: '/fuer/vereine-und-ehrenamt', t: 'Vereinskleidung bedrucken lassen' } },
   { c: 'Herne', id: 'herne',
     d: 'Herne liegt rund 30 km entfernt an der A42. Für Firmen aus Herne druckt westernprint Polos, Hoodies und Shirts mit Logo, gemischte Größen und Farben in einer Bestellung. Vor dem Druck bekommst du einen Korrekturabzug, die Serie ist 5 bis 7 Werktage nach Freigabe fertig und geht per DHL raus.',
     l: { href: '/fuer/firmen-und-buero', t: 'Firmenkleidung mit Logo' } },
@@ -87,6 +87,8 @@ const weiter: Stadt[] = [
 ];
 
 const faqs = [
+  { q: 'Druckt westernprint auch für Kunden in ganz NRW?', a: 'Ja. westernprint druckt in Oberhausen und liefert per DHL mit Sendungsnummer nach ganz Nordrhein-Westfalen, zum Beispiel nach Düsseldorf, Köln, Münster, Bielefeld, Wuppertal und Aachen. Ein Einzelstück ist in der Regel 3 bis 5 Werktage nach der Bestellung da. Serien sind 5 bis 7 Werktage nach Freigabe des Korrekturabzugs fertig.' },
+  { q: 'Was gehört bei westernprint zur Textilveredelung?', a: 'Textilveredelung heißt bei westernprint Textildruck: Logos, Schriftzüge, Namen und Nummern im DTF-Druck auf T-Shirts, Polos, Hoodies, Jacken, Arbeitskleidung und Taschen. Der Druck hält auf Baumwolle, Mischgewebe und Polyester.' },
   { q: 'Druckt ihr auch für Kunden aus Essen, Duisburg oder Bochum?', a: 'Ja. Unsere Druckerei steht in Oberhausen, produziert wird für das ganze Ruhrgebiet. Aus Mülheim, Duisburg, Essen, Bottrop und Dinslaken bist du in etwa 20 Minuten bei uns. Alles Weitere liefern wir per DHL, Einzelstücke in der Regel 3 bis 5 Werktage nach der Bestellung.' },
   { q: 'Wie schnell bekommt ein Verein aus Essen seine Shirts?', a: 'westernprint schickt dem Verein an Werktagen innerhalb von 24 Stunden ein Angebot. Nach der Freigabe des Korrekturabzugs sind Serien in 5 bis 7 Werktagen fertig, Einzelstücke in 1 bis 3 Werktagen. Die Druckerei in Oberhausen liegt rund 16 km von der Essener Innenstadt entfernt. Der Verein holt kostenlos ab oder bekommt die Shirts per DHL.' },
   { q: 'Kann eine Firma aus Duisburg ihre Arbeitskleidung in Oberhausen abholen?', a: `Ja. Die Abholung in der Schenkendorfstraße 45 in Oberhausen ist kostenlos, ${oeffnungszeiten.text} nach kurzer Absprache. Aus der Duisburger Innenstadt sind es rund 13 km über die A40. Wer nicht abholen will, bekommt die Ware per DHL.` },
@@ -101,8 +103,8 @@ const ld = [
   {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Textildruck im Ruhrgebiet',
-    serviceType: 'Textildruck, DTF-Druck, DTG-Druck, Vereinskleidung, Arbeitskleidung',
+    name: 'Textildruck im Ruhrgebiet und in NRW',
+    serviceType: 'Textildruck, Textilveredelung, DTF-Druck, DTG-Druck, Vereinskleidung, Arbeitskleidung',
     provider: { '@id': `${site.url}/#organization` },
     areaServed: [
       'Oberhausen', 'Mülheim an der Ruhr', 'Duisburg', 'Essen', 'Bottrop', 'Dinslaken',
@@ -115,14 +117,14 @@ const ld = [
 ];
 ---
 <Base
-  title="Textildruck Ruhrgebiet: Essen, Duisburg, Mülheim, Bottrop"
-  description="Textildruck fürs ganze Ruhrgebiet, gedruckt in Oberhausen. Vereinskleidung, Arbeitskleidung, Abi-Shirts und Einzelstücke per DTF und DTG. Abholung aus Essen, Duisburg, Mülheim und Bottrop in rund 20 Minuten."
+  title="Textildruck Ruhrgebiet und NRW: Textilveredelung aus Oberhausen"
+  description="Textildruck und Textilveredelung für das Ruhrgebiet und ganz NRW, gedruckt in Oberhausen. Vereinskleidung, Arbeitskleidung und Abi-Shirts, vom Einzelstück bis zur Großauflage."
   jsonLd={ld}
 >
   <PageHero
-    eyebrow="Ruhrgebiet"
-    title="Textildruck fürs Revier. <span class='hl'>Gedruckt in Oberhausen.</span>"
-    lede="Vereinstrikots, Firmenpolos, Abi-Shirts und Einzelstücke für Essen, Duisburg, Mülheim, Bottrop und das ganze Ruhrgebiet. Eigene Maschinen, kein Zwischenhändler, ab einem Stück."
+    eyebrow="Ruhrgebiet und NRW"
+    title="Textildruck im Ruhrgebiet und in NRW. <span class='hl'>Gedruckt in Oberhausen.</span>"
+    lede="Vereinstrikots, Firmenpolos, Abi-Shirts und Einzelstücke für Essen, Duisburg, Mülheim, Bottrop, das ganze Ruhrgebiet und Nordrhein-Westfalen. Eigene Maschinen, kein Zwischenhändler, ab einem Stück."
     image="/img/werkstatt-heisspresse.jpg"
     imageAlt="Bünyamin Dursun an der Heißpresse in der westernprint-Werkstatt in Oberhausen"
     cta={{ label: 'Angebot in 24 Stunden', href: '#anfrage' }}
@@ -132,7 +134,7 @@ const ld = [
   <section class="section-tight">
     <div class="container">
       <p class="answer reveal">
-        westernprint ist eine Textildruckerei in Oberhausen und druckt für Vereine, Firmen, Schulen und Privatleute im ganzen Ruhrgebiet.
+        westernprint ist eine Textildruckerei in Oberhausen und druckt für Vereine, Firmen, Schulen und Privatleute im ganzen Ruhrgebiet und in ganz Nordrhein-Westfalen.
         Die Werkstatt in der {site.address.street} liegt rund 9 km von Mülheim an der Ruhr, 13 km von Duisburg und 16 km von Essen entfernt.
         Gedruckt wird in eigener Produktion per DTF und DTG, ab 1 Stück und ohne Einrichtungskosten.
         Einzelstücke sind in der Regel in 1 bis 3 Werktagen fertig, Serien 5 bis 7 Werktage nach Freigabe.
@@ -175,6 +177,28 @@ const ld = [
     </div>
   </section>
 
+  <section class="section-tight" id="nrw">
+    <div class="container">
+      <div class="section-head reveal">
+        <h2>Textildruck und Textilveredelung für ganz NRW</h2>
+      </div>
+      <div class="nrw reveal">
+        <p>
+          Auch außerhalb des Ruhrgebiets druckt westernprint für Kundinnen und Kunden in ganz Nordrhein-Westfalen:
+          für Vereine, Firmen, Schulen und Agenturen in Düsseldorf, Köln, Münster, Bielefeld, Wuppertal, Aachen und am Niederrhein.
+          Bestellt wird per Anfrage oder im Shop, geliefert wird per DHL mit Sendungsnummer.
+          Ein Einzelstück ist in der Regel 3 bis 5 Werktage nach der Bestellung da, eine Serie ist 5 bis 7 Werktage nach Freigabe des Korrekturabzugs fertig.
+        </p>
+        <p>
+          Textilveredelung heißt bei westernprint Textildruck: Logos, Schriftzüge, Namen und Nummern im DTF-Druck auf T-Shirts, Polos, Hoodies, Jacken, Arbeitskleidung und Taschen.
+          Der Druck hält auf Baumwolle, Mischgewebe und Polyester.
+          Für größere Mengen gelten Staffelpreise: Ein T-Shirt Basic mit einem Druck kostet bei 100 Stück {nb('T-Shirt Basic', 100)}, Stand {PREIS_STAND}.
+          Mehr dazu steht auf den Seiten <a class="accent" href="/grossauflagen">Großauflagen ab 50 Stück</a>, <a class="accent" href="/fuer/firmen-und-buero">Firmenkleidung mit Logo</a> und <a class="accent" href="/fuer/vereine-und-ehrenamt">Vereinskleidung bedrucken</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <section class="section-tight alt">
     <div class="container">
       <div class="section-head reveal">
@@ -182,7 +206,7 @@ const ld = [
       </div>
       <div class="grid grid-4">
         {[
-          { icon: 'users', t: 'Vereine und Teams', d: 'Trikots mit Namen und Nummern, Trainingsshirts, Fanartikel. Fußball, Kampfsport, Karneval, Schützen.', href: '/fuer/sportvereine' },
+          { icon: 'users', t: 'Vereine und Teams', d: 'Vereinskleidung, Teamshirts und Trikots mit Namen und Nummern. Fußball, Kampfsport, Karneval, Schützen.', href: '/fuer/vereine-und-ehrenamt' },
           { icon: 'buildings', t: 'Betriebe und Handwerk', d: 'Polos, Hoodies und Workwear mit Logo. Auch auf eure eigene Kleidung gedruckt.', href: '/fuer/handwerksbetriebe' },
           { icon: 'graduation-cap', t: 'Schulen und Abschluss', d: 'Abi-Shirts und Kita-Abschluss mit allen Namen. Eine Sammelbestellung, ein Liefertermin.', href: '/fuer/abschlussklassen' },
           { icon: 'confetti', t: 'Feiern und Einzelstücke', d: 'Junggesellenabschied, Geburtstag, Geschenk. Ein Shirt reicht, keine Mindestmenge.', href: '/fuer/jga-und-feiern' },
@@ -256,6 +280,9 @@ const ld = [
 </Base>
 
 <style>
+  .nrw { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 48px); }
+  .nrw p { color: var(--text-2); font-size: 1.02rem; line-height: 1.65; max-width: 62ch; }
+  @media (max-width: 800px) { .nrw { grid-template-columns: 1fr; } }
   .answer { max-width: 68ch; font-size: 1.12rem; color: var(--text); }
   .cities { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
   .city { display: grid; gap: 10px; align-content: start; padding: 20px 22px; border: 1px solid var(--line); border-radius: var(--radius-card); background: var(--surface); scroll-margin-top: calc(var(--nav-h) + 24px); }
