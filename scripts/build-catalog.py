@@ -23,11 +23,14 @@ def cat_of(b):
     return {'T-Shirt':'T-Shirts','Hoodie':'Hoodies','Sweatshirt':'Sweatshirts','Polo':'Polos','Tank Top':'Tank Tops','Hose':'Hosen','Jacke':'Jacken','Bag':'Taschen','Accessoire':'Accessoires','Sonstiges':'Jacken'}.get(c, c)
 def gender_label(g):
     return {'unisex':'Unisex','male':'Herren','herren':'Herren','female':'Damen','damen':'Damen','baby':'Baby','kids':'Kinder','kinder':'Kinder'}.get((g or '').lower(), g or 'Unisex')
+def catalog_price(ek): return math.ceil((ek * 1.25 + 3.0) * 1.19 * 2) / 2
 def shop_price(b):
     old = old_by_style.get(b['style'])
     if old: return old['minPrice']
-    net = b['ekMin'] * 1.25 + 3.0
-    return math.ceil(net * 1.19 * 2) / 2
+    return catalog_price(b['ekMin'])
+# Preis je Farbe aus dem EK der Variante (gleiche Formel wie shop_price), statt ein Preis aus dem günstigsten EK.
+# Stella Alma (08.12.2026): Heather-Farben haben einen höheren EK (Essential Heathers 12,71, Eco Heather 14,49 statt 12,08).
+EK_VARIANT_PRICING = {'STSW212'}
 # Sonderpreise Changer-Familie (03.10.2026, der Kundin schriftlich zugesagt): pricing "pod".
 # variant.price = Bruttopreis inkl. EINER Druckseite in beliebiger Druckgröße. Zweite Seite +5,95 €, Ärmel je +3,57 €
 # (rechnen Shop-Seite src/pages/shop/[handle].astro und Kassen-Worker westernprint-checkout/src/catalog.js).
@@ -102,12 +105,14 @@ for b in POD:
         'modelImage': f"/img/products/{model}" if b['modelImage'] else None,
         'extraImages': [i['url'] for i in old['images']] if old else [],
         'colors': colors, 'sizes': sizes, 'price': price, 'minPrice': price,
-        'variants': [{'id': f"{b['style']}-{c['id']}-{s}", 'color': c['id'], 'size': s, 'price': pod_variant_price(rule, ek, c['id'], s, c['name']) if rule else price,
+        'variants': [{'id': f"{b['style']}-{c['id']}-{s}", 'color': c['id'], 'size': s,
+                      'price': pod_variant_price(rule, ek, c['id'], s, c['name']) if rule else catalog_price(ek[(c['id'], s)]) if b['style'] in EK_VARIANT_PRICING and (c['id'], s) in ek else price,
                       # S/S: Farbe/Größe, die es bei Stanley/Stella nicht gibt (z. B. 4XL in Modefarben), ist nicht bestellbar
                       'available': not (b['supplier'] == 'STANLEY_STELLA' and c['id'] in ek_colors and (c['id'], s) not in ek)} for c in b['colors'] for s in sizes],
     })
     if rule:
         products[-1]['pricing'] = 'pod'
+    if rule or b['style'] in EK_VARIANT_PRICING:
         products[-1]['price'] = products[-1]['minPrice'] = min(v['price'] for v in products[-1]['variants'])
 print(len(products), 'Produkte,', sum(len(p['variants']) for p in products), 'Varianten,', len(jobs), 'Bilder zu laden', flush=True)
 with concurrent.futures.ThreadPoolExecutor(12) as ex:

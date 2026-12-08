@@ -168,6 +168,10 @@
   "comfort-tank-top": {
    "date": "2026-10-28",
    "note": "freigegeben von Bünyamin (Hersteller-Maßtabellen, Druckbereiche nach Regeln)"
+  },
+  "stella-alma": {
+   "date": "2026-12-08",
+   "note": "Hersteller-Maßtabelle, Druckbereiche nach Regeln 2026-10-28.1 berechnet (Claude); gilt als freigegeben, sobald Bünyamin den PR merged"
   }
  }
 }

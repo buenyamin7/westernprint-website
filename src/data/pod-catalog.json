@@ -27355,6 +27355,1392 @@
   ]
  },
  {
+  "supplier": "STANLEY_STELLA",
+  "style": "STSW212",
+  "name": "Stella Alma",
+  "category": "Sweatshirt",
+  "gender": "Damen",
+  "colors": [
+   {
+    "id": "C002",
+    "name": "Black",
+    "hex": "#2A2B2D"
+   },
+   {
+    "id": "C001",
+    "name": "White",
+    "hex": "#F4F9FF"
+   },
+   {
+    "id": "C727",
+    "name": "French Navy",
+    "hex": "#282D3C"
+   },
+   {
+    "id": "C054",
+    "name": "Natural Raw",
+    "hex": "#E0D5C7"
+   },
+   {
+    "id": "C101",
+    "name": "Fraiche Peche",
+    "hex": "#E6BDA5"
+   },
+   {
+    "id": "C129",
+    "name": "Bubble Pink",
+    "hex": "#D393B3"
+   },
+   {
+    "id": "C244",
+    "name": "Burgundy",
+    "hex": "#64242E"
+   },
+   {
+    "id": "C063",
+    "name": "Lavender",
+    "hex": "#B1AFC4"
+   },
+   {
+    "id": "C359",
+    "name": "Dusk",
+    "hex": "#3F487A"
+   },
+   {
+    "id": "C088",
+    "name": "Worker Blue",
+    "hex": "#273679"
+   },
+   {
+    "id": "C728",
+    "name": "Blue Ice",
+    "hex": "#E2E9EA"
+   },
+   {
+    "id": "C156",
+    "name": "Blue Grey",
+    "hex": "#62677A"
+   },
+   {
+    "id": "C136",
+    "name": "Deep Teal",
+    "hex": "#325068"
+   },
+   {
+    "id": "C144",
+    "name": "Green Bay",
+    "hex": "#6F827C"
+   },
+   {
+    "id": "C735",
+    "name": "Misty Jade",
+    "hex": "#B5D1B5"
+   },
+   {
+    "id": "C356",
+    "name": "Viva Yellow",
+    "hex": "#F3DF8F"
+   },
+   {
+    "id": "C155",
+    "name": "Honey Paper",
+    "hex": "#EFE8D0"
+   },
+   {
+    "id": "C730",
+    "name": "Heritage Brown",
+    "hex": "#995444"
+   },
+   {
+    "id": "C135",
+    "name": "Mocha",
+    "hex": "#6E6058"
+   },
+   {
+    "id": "C146",
+    "name": "Cool Heather Grey",
+    "hex": "#EFEBEC"
+   },
+   {
+    "id": "C147",
+    "name": "Eco Heather",
+    "hex": "#F5F0E9"
+   },
+   {
+    "id": "C731",
+    "name": "Heather Haze",
+    "hex": "#DDD8D1"
+   },
+   {
+    "id": "C253",
+    "name": "Anthracite",
+    "hex": "#4A4B4D"
+   }
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL"
+  ],
+  "ekMin": 12.08,
+  "ekMax": 14.49,
+  "unitPriceFrom": 19.08,
+  "unitPriceTo": 21.49,
+  "imageUrl": null,
+  "description": "1x1-Rippstrick an Halsausschnitt, Ärmelbündchen und unterem Saum\nNackenband aus Grosgrain (Ripsband)\nHalbmond aus Oberstoff im Nacken\nEingesetzte Ärmel mit überschnittenen Schultern\nDurchgehende Doppelabsteppung",
+  "modelImage": "https://res.cloudinary.com/www-stanleystella-com/t_pim/TechnicalNames/SFM5_STSW212_C156.jpg",
+  "grammage": null,
+  "fit": null,
+  "composition": null,
+  "variants": [
+   {
+    "color": "C002",
+    "colorName": "Black",
+    "hex": "#2A2B2D",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 92
+   },
+   {
+    "color": "C002",
+    "colorName": "Black",
+    "hex": "#2A2B2D",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 423
+   },
+   {
+    "color": "C002",
+    "colorName": "Black",
+    "hex": "#2A2B2D",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 659
+   },
+   {
+    "color": "C002",
+    "colorName": "Black",
+    "hex": "#2A2B2D",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 458
+   },
+   {
+    "color": "C002",
+    "colorName": "Black",
+    "hex": "#2A2B2D",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 218
+   },
+   {
+    "color": "C002",
+    "colorName": "Black",
+    "hex": "#2A2B2D",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 145
+   },
+   {
+    "color": "C001",
+    "colorName": "White",
+    "hex": "#F4F9FF",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 180
+   },
+   {
+    "color": "C001",
+    "colorName": "White",
+    "hex": "#F4F9FF",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 392
+   },
+   {
+    "color": "C001",
+    "colorName": "White",
+    "hex": "#F4F9FF",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 506
+   },
+   {
+    "color": "C001",
+    "colorName": "White",
+    "hex": "#F4F9FF",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 321
+   },
+   {
+    "color": "C001",
+    "colorName": "White",
+    "hex": "#F4F9FF",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 199
+   },
+   {
+    "color": "C001",
+    "colorName": "White",
+    "hex": "#F4F9FF",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 94
+   },
+   {
+    "color": "C727",
+    "colorName": "French Navy",
+    "hex": "#282D3C",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 199
+   },
+   {
+    "color": "C727",
+    "colorName": "French Navy",
+    "hex": "#282D3C",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 463
+   },
+   {
+    "color": "C727",
+    "colorName": "French Navy",
+    "hex": "#282D3C",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 666
+   },
+   {
+    "color": "C727",
+    "colorName": "French Navy",
+    "hex": "#282D3C",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 250
+   },
+   {
+    "color": "C727",
+    "colorName": "French Navy",
+    "hex": "#282D3C",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 213
+   },
+   {
+    "color": "C727",
+    "colorName": "French Navy",
+    "hex": "#282D3C",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 90
+   },
+   {
+    "color": "C054",
+    "colorName": "Natural Raw",
+    "hex": "#E0D5C7",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 349
+   },
+   {
+    "color": "C054",
+    "colorName": "Natural Raw",
+    "hex": "#E0D5C7",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 853
+   },
+   {
+    "color": "C054",
+    "colorName": "Natural Raw",
+    "hex": "#E0D5C7",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 999
+   },
+   {
+    "color": "C054",
+    "colorName": "Natural Raw",
+    "hex": "#E0D5C7",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 687
+   },
+   {
+    "color": "C054",
+    "colorName": "Natural Raw",
+    "hex": "#E0D5C7",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 406
+   },
+   {
+    "color": "C054",
+    "colorName": "Natural Raw",
+    "hex": "#E0D5C7",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 187
+   },
+   {
+    "color": "C101",
+    "colorName": "Fraiche Peche",
+    "hex": "#E6BDA5",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 155
+   },
+   {
+    "color": "C101",
+    "colorName": "Fraiche Peche",
+    "hex": "#E6BDA5",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 299
+   },
+   {
+    "color": "C101",
+    "colorName": "Fraiche Peche",
+    "hex": "#E6BDA5",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 411
+   },
+   {
+    "color": "C101",
+    "colorName": "Fraiche Peche",
+    "hex": "#E6BDA5",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 275
+   },
+   {
+    "color": "C101",
+    "colorName": "Fraiche Peche",
+    "hex": "#E6BDA5",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 193
+   },
+   {
+    "color": "C101",
+    "colorName": "Fraiche Peche",
+    "hex": "#E6BDA5",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 228
+   },
+   {
+    "color": "C129",
+    "colorName": "Bubble Pink",
+    "hex": "#D393B3",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 237
+   },
+   {
+    "color": "C129",
+    "colorName": "Bubble Pink",
+    "hex": "#D393B3",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 706
+   },
+   {
+    "color": "C129",
+    "colorName": "Bubble Pink",
+    "hex": "#D393B3",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 1082
+   },
+   {
+    "color": "C129",
+    "colorName": "Bubble Pink",
+    "hex": "#D393B3",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 518
+   },
+   {
+    "color": "C129",
+    "colorName": "Bubble Pink",
+    "hex": "#D393B3",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 219
+   },
+   {
+    "color": "C129",
+    "colorName": "Bubble Pink",
+    "hex": "#D393B3",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 118
+   },
+   {
+    "color": "C244",
+    "colorName": "Burgundy",
+    "hex": "#64242E",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 264
+   },
+   {
+    "color": "C244",
+    "colorName": "Burgundy",
+    "hex": "#64242E",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 573
+   },
+   {
+    "color": "C244",
+    "colorName": "Burgundy",
+    "hex": "#64242E",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 530
+   },
+   {
+    "color": "C244",
+    "colorName": "Burgundy",
+    "hex": "#64242E",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 334
+   },
+   {
+    "color": "C244",
+    "colorName": "Burgundy",
+    "hex": "#64242E",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 175
+   },
+   {
+    "color": "C244",
+    "colorName": "Burgundy",
+    "hex": "#64242E",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 168
+   },
+   {
+    "color": "C063",
+    "colorName": "Lavender",
+    "hex": "#B1AFC4",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 284
+   },
+   {
+    "color": "C063",
+    "colorName": "Lavender",
+    "hex": "#B1AFC4",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 650
+   },
+   {
+    "color": "C063",
+    "colorName": "Lavender",
+    "hex": "#B1AFC4",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 778
+   },
+   {
+    "color": "C063",
+    "colorName": "Lavender",
+    "hex": "#B1AFC4",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 475
+   },
+   {
+    "color": "C063",
+    "colorName": "Lavender",
+    "hex": "#B1AFC4",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 268
+   },
+   {
+    "color": "C063",
+    "colorName": "Lavender",
+    "hex": "#B1AFC4",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 155
+   },
+   {
+    "color": "C359",
+    "colorName": "Dusk",
+    "hex": "#3F487A",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 108
+   },
+   {
+    "color": "C359",
+    "colorName": "Dusk",
+    "hex": "#3F487A",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 306
+   },
+   {
+    "color": "C359",
+    "colorName": "Dusk",
+    "hex": "#3F487A",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 313
+   },
+   {
+    "color": "C359",
+    "colorName": "Dusk",
+    "hex": "#3F487A",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 259
+   },
+   {
+    "color": "C359",
+    "colorName": "Dusk",
+    "hex": "#3F487A",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 145
+   },
+   {
+    "color": "C359",
+    "colorName": "Dusk",
+    "hex": "#3F487A",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 141
+   },
+   {
+    "color": "C088",
+    "colorName": "Worker Blue",
+    "hex": "#273679",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 217
+   },
+   {
+    "color": "C088",
+    "colorName": "Worker Blue",
+    "hex": "#273679",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 544
+   },
+   {
+    "color": "C088",
+    "colorName": "Worker Blue",
+    "hex": "#273679",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 567
+   },
+   {
+    "color": "C088",
+    "colorName": "Worker Blue",
+    "hex": "#273679",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 372
+   },
+   {
+    "color": "C088",
+    "colorName": "Worker Blue",
+    "hex": "#273679",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 201
+   },
+   {
+    "color": "C088",
+    "colorName": "Worker Blue",
+    "hex": "#273679",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 138
+   },
+   {
+    "color": "C728",
+    "colorName": "Blue Ice",
+    "hex": "#E2E9EA",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 90
+   },
+   {
+    "color": "C728",
+    "colorName": "Blue Ice",
+    "hex": "#E2E9EA",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 212
+   },
+   {
+    "color": "C728",
+    "colorName": "Blue Ice",
+    "hex": "#E2E9EA",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 327
+   },
+   {
+    "color": "C728",
+    "colorName": "Blue Ice",
+    "hex": "#E2E9EA",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 147
+   },
+   {
+    "color": "C728",
+    "colorName": "Blue Ice",
+    "hex": "#E2E9EA",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 157
+   },
+   {
+    "color": "C728",
+    "colorName": "Blue Ice",
+    "hex": "#E2E9EA",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 112
+   },
+   {
+    "color": "C156",
+    "colorName": "Blue Grey",
+    "hex": "#62677A",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 166
+   },
+   {
+    "color": "C156",
+    "colorName": "Blue Grey",
+    "hex": "#62677A",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 339
+   },
+   {
+    "color": "C156",
+    "colorName": "Blue Grey",
+    "hex": "#62677A",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 399
+   },
+   {
+    "color": "C156",
+    "colorName": "Blue Grey",
+    "hex": "#62677A",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 209
+   },
+   {
+    "color": "C156",
+    "colorName": "Blue Grey",
+    "hex": "#62677A",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 193
+   },
+   {
+    "color": "C156",
+    "colorName": "Blue Grey",
+    "hex": "#62677A",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 96
+   },
+   {
+    "color": "C136",
+    "colorName": "Deep Teal",
+    "hex": "#325068",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 282
+   },
+   {
+    "color": "C136",
+    "colorName": "Deep Teal",
+    "hex": "#325068",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 789
+   },
+   {
+    "color": "C136",
+    "colorName": "Deep Teal",
+    "hex": "#325068",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 834
+   },
+   {
+    "color": "C136",
+    "colorName": "Deep Teal",
+    "hex": "#325068",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 469
+   },
+   {
+    "color": "C136",
+    "colorName": "Deep Teal",
+    "hex": "#325068",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 235
+   },
+   {
+    "color": "C136",
+    "colorName": "Deep Teal",
+    "hex": "#325068",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 91
+   },
+   {
+    "color": "C144",
+    "colorName": "Green Bay",
+    "hex": "#6F827C",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 433
+   },
+   {
+    "color": "C144",
+    "colorName": "Green Bay",
+    "hex": "#6F827C",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 1005
+   },
+   {
+    "color": "C144",
+    "colorName": "Green Bay",
+    "hex": "#6F827C",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 1348
+   },
+   {
+    "color": "C144",
+    "colorName": "Green Bay",
+    "hex": "#6F827C",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 780
+   },
+   {
+    "color": "C144",
+    "colorName": "Green Bay",
+    "hex": "#6F827C",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 381
+   },
+   {
+    "color": "C144",
+    "colorName": "Green Bay",
+    "hex": "#6F827C",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 197
+   },
+   {
+    "color": "C735",
+    "colorName": "Misty Jade",
+    "hex": "#B5D1B5",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 191
+   },
+   {
+    "color": "C735",
+    "colorName": "Misty Jade",
+    "hex": "#B5D1B5",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 229
+   },
+   {
+    "color": "C735",
+    "colorName": "Misty Jade",
+    "hex": "#B5D1B5",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 341
+   },
+   {
+    "color": "C735",
+    "colorName": "Misty Jade",
+    "hex": "#B5D1B5",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 195
+   },
+   {
+    "color": "C735",
+    "colorName": "Misty Jade",
+    "hex": "#B5D1B5",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 156
+   },
+   {
+    "color": "C735",
+    "colorName": "Misty Jade",
+    "hex": "#B5D1B5",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 119
+   },
+   {
+    "color": "C356",
+    "colorName": "Viva Yellow",
+    "hex": "#F3DF8F",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 42
+   },
+   {
+    "color": "C356",
+    "colorName": "Viva Yellow",
+    "hex": "#F3DF8F",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 222
+   },
+   {
+    "color": "C356",
+    "colorName": "Viva Yellow",
+    "hex": "#F3DF8F",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 172
+   },
+   {
+    "color": "C356",
+    "colorName": "Viva Yellow",
+    "hex": "#F3DF8F",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 102
+   },
+   {
+    "color": "C356",
+    "colorName": "Viva Yellow",
+    "hex": "#F3DF8F",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 59
+   },
+   {
+    "color": "C356",
+    "colorName": "Viva Yellow",
+    "hex": "#F3DF8F",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 73
+   },
+   {
+    "color": "C155",
+    "colorName": "Honey Paper",
+    "hex": "#EFE8D0",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 334
+   },
+   {
+    "color": "C155",
+    "colorName": "Honey Paper",
+    "hex": "#EFE8D0",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 888
+   },
+   {
+    "color": "C155",
+    "colorName": "Honey Paper",
+    "hex": "#EFE8D0",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 970
+   },
+   {
+    "color": "C155",
+    "colorName": "Honey Paper",
+    "hex": "#EFE8D0",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 578
+   },
+   {
+    "color": "C155",
+    "colorName": "Honey Paper",
+    "hex": "#EFE8D0",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 295
+   },
+   {
+    "color": "C155",
+    "colorName": "Honey Paper",
+    "hex": "#EFE8D0",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 156
+   },
+   {
+    "color": "C730",
+    "colorName": "Heritage Brown",
+    "hex": "#995444",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 336
+   },
+   {
+    "color": "C730",
+    "colorName": "Heritage Brown",
+    "hex": "#995444",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 817
+   },
+   {
+    "color": "C730",
+    "colorName": "Heritage Brown",
+    "hex": "#995444",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 929
+   },
+   {
+    "color": "C730",
+    "colorName": "Heritage Brown",
+    "hex": "#995444",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 504
+   },
+   {
+    "color": "C730",
+    "colorName": "Heritage Brown",
+    "hex": "#995444",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 274
+   },
+   {
+    "color": "C730",
+    "colorName": "Heritage Brown",
+    "hex": "#995444",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 138
+   },
+   {
+    "color": "C135",
+    "colorName": "Mocha",
+    "hex": "#6E6058",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 36
+   },
+   {
+    "color": "C135",
+    "colorName": "Mocha",
+    "hex": "#6E6058",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 243
+   },
+   {
+    "color": "C135",
+    "colorName": "Mocha",
+    "hex": "#6E6058",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 259
+   },
+   {
+    "color": "C135",
+    "colorName": "Mocha",
+    "hex": "#6E6058",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 76
+   },
+   {
+    "color": "C135",
+    "colorName": "Mocha",
+    "hex": "#6E6058",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 45
+   },
+   {
+    "color": "C135",
+    "colorName": "Mocha",
+    "hex": "#6E6058",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 26
+   },
+   {
+    "color": "C146",
+    "colorName": "Cool Heather Grey",
+    "hex": "#EFEBEC",
+    "size": "XS",
+    "image": null,
+    "ek": 12.71,
+    "stock": 310
+   },
+   {
+    "color": "C146",
+    "colorName": "Cool Heather Grey",
+    "hex": "#EFEBEC",
+    "size": "S",
+    "image": null,
+    "ek": 12.71,
+    "stock": 797
+   },
+   {
+    "color": "C146",
+    "colorName": "Cool Heather Grey",
+    "hex": "#EFEBEC",
+    "size": "M",
+    "image": null,
+    "ek": 12.71,
+    "stock": 840
+   },
+   {
+    "color": "C146",
+    "colorName": "Cool Heather Grey",
+    "hex": "#EFEBEC",
+    "size": "L",
+    "image": null,
+    "ek": 12.71,
+    "stock": 441
+   },
+   {
+    "color": "C146",
+    "colorName": "Cool Heather Grey",
+    "hex": "#EFEBEC",
+    "size": "XL",
+    "image": null,
+    "ek": 12.71,
+    "stock": 155
+   },
+   {
+    "color": "C146",
+    "colorName": "Cool Heather Grey",
+    "hex": "#EFEBEC",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.71,
+    "stock": 67
+   },
+   {
+    "color": "C147",
+    "colorName": "Eco Heather",
+    "hex": "#F5F0E9",
+    "size": "XS",
+    "image": null,
+    "ek": 14.49,
+    "stock": 156
+   },
+   {
+    "color": "C147",
+    "colorName": "Eco Heather",
+    "hex": "#F5F0E9",
+    "size": "S",
+    "image": null,
+    "ek": 14.49,
+    "stock": 461
+   },
+   {
+    "color": "C147",
+    "colorName": "Eco Heather",
+    "hex": "#F5F0E9",
+    "size": "M",
+    "image": null,
+    "ek": 14.49,
+    "stock": 478
+   },
+   {
+    "color": "C147",
+    "colorName": "Eco Heather",
+    "hex": "#F5F0E9",
+    "size": "L",
+    "image": null,
+    "ek": 14.49,
+    "stock": 337
+   },
+   {
+    "color": "C147",
+    "colorName": "Eco Heather",
+    "hex": "#F5F0E9",
+    "size": "XL",
+    "image": null,
+    "ek": 14.49,
+    "stock": 187
+   },
+   {
+    "color": "C147",
+    "colorName": "Eco Heather",
+    "hex": "#F5F0E9",
+    "size": "XXL",
+    "image": null,
+    "ek": 14.49,
+    "stock": 113
+   },
+   {
+    "color": "C731",
+    "colorName": "Heather Haze",
+    "hex": "#DDD8D1",
+    "size": "XS",
+    "image": null,
+    "ek": 12.71,
+    "stock": 167
+   },
+   {
+    "color": "C731",
+    "colorName": "Heather Haze",
+    "hex": "#DDD8D1",
+    "size": "S",
+    "image": null,
+    "ek": 12.71,
+    "stock": 246
+   },
+   {
+    "color": "C731",
+    "colorName": "Heather Haze",
+    "hex": "#DDD8D1",
+    "size": "M",
+    "image": null,
+    "ek": 12.71,
+    "stock": 386
+   },
+   {
+    "color": "C731",
+    "colorName": "Heather Haze",
+    "hex": "#DDD8D1",
+    "size": "L",
+    "image": null,
+    "ek": 12.71,
+    "stock": 312
+   },
+   {
+    "color": "C731",
+    "colorName": "Heather Haze",
+    "hex": "#DDD8D1",
+    "size": "XL",
+    "image": null,
+    "ek": 12.71,
+    "stock": 149
+   },
+   {
+    "color": "C731",
+    "colorName": "Heather Haze",
+    "hex": "#DDD8D1",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.71,
+    "stock": 124
+   },
+   {
+    "color": "C253",
+    "colorName": "Anthracite",
+    "hex": "#4A4B4D",
+    "size": "XS",
+    "image": null,
+    "ek": 12.08,
+    "stock": 34
+   },
+   {
+    "color": "C253",
+    "colorName": "Anthracite",
+    "hex": "#4A4B4D",
+    "size": "S",
+    "image": null,
+    "ek": 12.08,
+    "stock": 295
+   },
+   {
+    "color": "C253",
+    "colorName": "Anthracite",
+    "hex": "#4A4B4D",
+    "size": "M",
+    "image": null,
+    "ek": 12.08,
+    "stock": 149
+   },
+   {
+    "color": "C253",
+    "colorName": "Anthracite",
+    "hex": "#4A4B4D",
+    "size": "L",
+    "image": null,
+    "ek": 12.08,
+    "stock": 263
+   },
+   {
+    "color": "C253",
+    "colorName": "Anthracite",
+    "hex": "#4A4B4D",
+    "size": "XL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 127
+   },
+   {
+    "color": "C253",
+    "colorName": "Anthracite",
+    "hex": "#4A4B4D",
+    "size": "XXL",
+    "image": null,
+    "ek": 12.08,
+    "stock": 97
+   }
+  ]
+ },
+ {
   "supplier": "STEDMAN",
   "style": "ST5650",
   "name": "Sweatpants Select",

@@ -1,5 +1,5 @@
 Designer V2 Abdeckung, Regeln 2026-10-28.1
-42 Produkte im Designer V2, davon 42 freigegeben
+43 Produkte im Designer V2, davon 43 freigegeben
 
 baby-bib: nicht im Designer V2 (kein Oberteil oder keine Daten), bleibt beim bisherigen Designer
 fisherman-beanie: nicht im Designer V2 (kein Oberteil oder keine Daten), bleibt beim bisherigen Designer
@@ -26,6 +26,12 @@ roller front: Farbfoto /img/products/roller-verdant-green-flat.webp ist anders g
 roller front: Farbfoto /img/products/roller-mocha-flat.webp ist anders gerendert (Silhouette 78 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
 roller back: Farbfoto /img/products/roller-verdant-green-flat-back.webp ist anders gerendert (Silhouette 80 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
 roller back: Farbfoto /img/products/roller-mocha-flat-back.webp ist anders gerendert (Silhouette 80 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
+stella-alma front: Farbfoto /img/products/stella-alma-blue-grey-flat.webp ist anders gerendert (Silhouette 66 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
+stella-alma front: Farbfoto /img/products/stella-alma-deep-teal-flat.webp ist anders gerendert (Silhouette 81 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
+stella-alma front: Farbfoto /img/products/stella-alma-honey-paper-flat.webp ist anders gerendert (Silhouette 71 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
+stella-alma front: Farbfoto /img/products/stella-alma-mocha-flat.webp ist anders gerendert (Silhouette 82 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
+stella-alma back: Farbfoto /img/products/stella-alma-blue-grey-flat-back.webp ist anders gerendert (Silhouette 79 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
+stella-alma back: Farbfoto /img/products/stella-alma-honey-paper-flat-back.webp ist anders gerendert (Silhouette 74 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
 sweatpants-select: nicht im Designer V2 (kein Oberteil oder keine Daten), bleibt beim bisherigen Designer
 baby-creator front: Farbfoto /img/products/baby-creator-eco-heather-flat.webp ist anders gerendert (Silhouette 81 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
 creator-2-0 back: Farbfoto /img/products/creator-2-0-dark-heather-blue-flat-back.webp ist anders gerendert (Silhouette 83 % gleich), Kragen und Länge sind abgeglichen, bitte im Kontrollbogen ansehen
