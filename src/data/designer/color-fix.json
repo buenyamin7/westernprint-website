@@ -7134,5 +7134,275 @@
     0.9974
    ]
   }
+ },
+ "stella-alma": {
+  "front": {
+   "/img/products/stella-alma-white-flat.webp": [
+    0.9931,
+    3.46,
+    -0.09,
+    0.9772
+   ],
+   "/img/products/stella-alma-french-navy-flat.webp": [
+    1.0,
+    0.0,
+    0.0,
+    0.9998
+   ],
+   "/img/products/stella-alma-natural-raw-flat.webp": [
+    1.0248,
+    -7.9,
+    -22.74,
+    0.9176
+   ],
+   "/img/products/stella-alma-fraiche-peche-flat.webp": [
+    0.9914,
+    3.58,
+    0.14,
+    0.9754
+   ],
+   "/img/products/stella-alma-bubble-pink-flat.webp": [
+    0.9914,
+    3.58,
+    0.14,
+    0.976
+   ],
+   "/img/products/stella-alma-burgundy-flat.webp": [
+    1.0017,
+    -0.12,
+    -1.23,
+    0.9944
+   ],
+   "/img/products/stella-alma-lavender-flat.webp": [
+    0.9914,
+    3.58,
+    0.14,
+    0.9762
+   ],
+   "/img/products/stella-alma-dusk-flat.webp": [
+    1.0546,
+    -19.14,
+    -20.92,
+    0.8571
+   ],
+   "/img/products/stella-alma-worker-blue-flat.webp": [
+    1.0,
+    0.0,
+    0.0,
+    0.9997
+   ],
+   "/img/products/stella-alma-blue-ice-flat.webp": [
+    0.9914,
+    3.58,
+    0.14,
+    0.9761
+   ],
+   "/img/products/stella-alma-blue-grey-flat.webp": [
+    1.1488,
+    -53.28,
+    -77.08,
+    0.6641
+   ],
+   "/img/products/stella-alma-deep-teal-flat.webp": [
+    1.0722,
+    -25.46,
+    -10.61,
+    0.8147
+   ],
+   "/img/products/stella-alma-green-bay-flat.webp": [
+    0.9983,
+    1.62,
+    1.23,
+    0.9953
+   ],
+   "/img/products/stella-alma-misty-jade-flat.webp": [
+    0.9931,
+    3.46,
+    -0.09,
+    0.9772
+   ],
+   "/img/products/stella-alma-viva-yellow-flat.webp": [
+    1.0376,
+    -14.33,
+    -4.97,
+    0.8869
+   ],
+   "/img/products/stella-alma-honey-paper-flat.webp": [
+    1.1221,
+    -42.55,
+    -46.41,
+    0.7132
+   ],
+   "/img/products/stella-alma-heritage-brown-flat.webp": [
+    1.0017,
+    -0.12,
+    -1.23,
+    0.9944
+   ],
+   "/img/products/stella-alma-mocha-flat.webp": [
+    1.0702,
+    -24.75,
+    -9.27,
+    0.82
+   ],
+   "/img/products/stella-alma-cool-heather-grey-flat.webp": [
+    1.0248,
+    -8.41,
+    -12.49,
+    0.9374
+   ],
+   "/img/products/stella-alma-eco-heather-flat.webp": [
+    0.9983,
+    0.62,
+    -0.77,
+    0.9931
+   ],
+   "/img/products/stella-alma-heather-haze-flat.webp": [
+    0.9698,
+    11.34,
+    5.92,
+    0.9615
+   ],
+   "/img/products/stella-alma-anthracite-flat.webp": [
+    1.0017,
+    -0.12,
+    -1.23,
+    0.9945
+   ]
+  },
+  "back": {
+   "/img/products/stella-alma-white-flat-back.webp": [
+    1.0106,
+    -3.81,
+    -12.53,
+    0.9494
+   ],
+   "/img/products/stella-alma-french-navy-flat-back.webp": [
+    1.0,
+    0.0,
+    0.0,
+    0.9998
+   ],
+   "/img/products/stella-alma-natural-raw-flat-back.webp": [
+    0.9948,
+    2.37,
+    -6.27,
+    0.9617
+   ],
+   "/img/products/stella-alma-fraiche-peche-flat-back.webp": [
+    1.0106,
+    -3.81,
+    -12.53,
+    0.9495
+   ],
+   "/img/products/stella-alma-bubble-pink-flat-back.webp": [
+    1.0088,
+    -3.67,
+    -12.27,
+    0.9521
+   ],
+   "/img/products/stella-alma-burgundy-flat-back.webp": [
+    1.0,
+    0.0,
+    0.0,
+    0.9991
+   ],
+   "/img/products/stella-alma-lavender-flat-back.webp": [
+    1.0088,
+    -2.67,
+    -12.27,
+    0.9518
+   ],
+   "/img/products/stella-alma-dusk-flat-back.webp": [
+    1.0344,
+    -11.32,
+    -18.02,
+    0.8888
+   ],
+   "/img/products/stella-alma-worker-blue-flat-back.webp": [
+    1.0,
+    0.0,
+    0.0,
+    0.9997
+   ],
+   "/img/products/stella-alma-blue-ice-flat-back.webp": [
+    1.0106,
+    -3.81,
+    -12.53,
+    0.9495
+   ],
+   "/img/products/stella-alma-blue-grey-flat-back.webp": [
+    1.0732,
+    -24.7,
+    -43.0,
+    0.7867
+   ],
+   "/img/products/stella-alma-deep-teal-flat-back.webp": [
+    1.0362,
+    -13.03,
+    -0.67,
+    0.889
+   ],
+   "/img/products/stella-alma-green-bay-flat-back.webp": [
+    1.0,
+    0.5,
+    -1.0,
+    0.997
+   ],
+   "/img/products/stella-alma-misty-jade-flat-back.webp": [
+    1.0088,
+    -3.17,
+    -12.27,
+    0.9499
+   ],
+   "/img/products/stella-alma-viva-yellow-flat-back.webp": [
+    0.9795,
+    7.39,
+    10.57,
+    0.9653
+   ],
+   "/img/products/stella-alma-honey-paper-flat-back.webp": [
+    1.1042,
+    -38.03,
+    -37.05,
+    0.7394
+   ],
+   "/img/products/stella-alma-heritage-brown-flat-back.webp": [
+    0.9983,
+    0.63,
+    1.23,
+    0.9965
+   ],
+   "/img/products/stella-alma-mocha-flat-back.webp": [
+    1.0362,
+    -13.03,
+    0.36,
+    0.891
+   ],
+   "/img/products/stella-alma-cool-heather-grey-flat-back.webp": [
+    0.9795,
+    6.9,
+    -5.1,
+    0.9617
+   ],
+   "/img/products/stella-alma-eco-heather-flat-back.webp": [
+    0.9613,
+    13.9,
+    13.79,
+    0.9623
+   ],
+   "/img/products/stella-alma-heather-haze-flat-back.webp": [
+    0.9744,
+    9.19,
+    -0.5,
+    0.9543
+   ],
+   "/img/products/stella-alma-anthracite-flat-back.webp": [
+    1.0,
+    0.0,
+    0.0,
+    0.9995
+   ]
+  }
  }
 }

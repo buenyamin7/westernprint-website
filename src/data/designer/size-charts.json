@@ -2022,6 +2022,68 @@
       },
       "notes": "Manufacturer chart also lists sizes not in the shop: XXS, 4XL, 5XL."
     },
+    "STSW212": {
+      "handle": "stella-alma",
+      "source": "https://api.stanleystella.com/ProductSheet/en_US/STSW212.pdf (page \"Size Guide\"); cross-checked identical numbers in the sheet linked from stanleystella.com: https://res.cloudinary.com/www-stanleystella-com/image/upload/Product%20Content/Product%20Sheets/en_GB/STSW212.pdf",
+      "definition": "Stanley/Stella product sheet 'Size Guide', 'Measurement in cm'. Labels exactly as published: 'A - Half Chest', 'B - Body Length', 'C - Sleeve Length'. No written measuring instruction is published; per the technical drawing on the same page: A = flat width straight across the front, side seam to side seam directly below the armholes; B = vertical from the high point of the shoulder (where shoulder meets neckline/collar/hood) down to the bottom hem; C = along the sleeve from the shoulder seam to the sleeve hem. No tolerance stated on the sheet.",
+      "sizes": {
+        "XS": {
+          "halfChestCm": 57,
+          "bodyLengthCm": 54,
+          "sleeveLengthCm": 46,
+          "ageLabel": null,
+          "other": {
+            "manufacturerSizeLabel": "XS"
+          }
+        },
+        "S": {
+          "halfChestCm": 60,
+          "bodyLengthCm": 57,
+          "sleeveLengthCm": 47.5,
+          "ageLabel": null,
+          "other": {
+            "manufacturerSizeLabel": "S"
+          }
+        },
+        "M": {
+          "halfChestCm": 63,
+          "bodyLengthCm": 59,
+          "sleeveLengthCm": 49,
+          "ageLabel": null,
+          "other": {
+            "manufacturerSizeLabel": "M"
+          }
+        },
+        "L": {
+          "halfChestCm": 66,
+          "bodyLengthCm": 61,
+          "sleeveLengthCm": 50.5,
+          "ageLabel": null,
+          "other": {
+            "manufacturerSizeLabel": "L"
+          }
+        },
+        "XL": {
+          "halfChestCm": 69,
+          "bodyLengthCm": 63,
+          "sleeveLengthCm": 52,
+          "ageLabel": null,
+          "other": {
+            "manufacturerSizeLabel": "XL"
+          }
+        },
+        "XXL": {
+          "halfChestCm": 73,
+          "bodyLengthCm": 65,
+          "sleeveLengthCm": 52,
+          "ageLabel": null,
+          "other": {
+            "manufacturerSizeLabel": "XXL"
+          }
+        }
+      },
+      "notes": "Fetched 2026-12-08. Medium Fit, 300 g/m2, set-in sleeves with dropped shoulders (sleeve length measured from the dropped shoulder seam). Manufacturer chart lists exactly the shop sizes XS to XXL."
+    },
     "ST5650": {
       "handle": "sweatpants-select",
       "source": "https://www.stedman.eu/en/sweatpants-select (accordion \"Garment Sizes\"); https://www.stedman.eu/public/customise/product-sheets/default/Stedman-ST5650-en.pdf; 2026_Stedman_Garment_Sizes.pdf in https://www.stedman.eu/public/archives/Stedman_Garment_Sizes.zip (linked from https://www.stedman.eu/en/resources)",

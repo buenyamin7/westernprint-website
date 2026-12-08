@@ -61,10 +61,12 @@ function hemCmFor(p) {
 
 // Höhenmaßstab k = (Pixel je cm aus der Länge) / (Pixel je cm aus der Breite).
 // k je Produkt aus Rundhals-Ansichten (oberster Punkt ~ Schulter), sonst Median der Marke und Gruppe.
+// Ist die Körperbreite vorne nur geschätzt (bodyFactor, Ärmel liegen im Foto am Körper an, z. B. Stella Alma), taugt das Foto
+// nicht für ein eigenes k: dann gilt der Median, und das Produkt verschiebt den Median der anderen nicht.
 const kOwn = {};
 for (const p of products) {
   const ov = overrides[p.handle], sh = shots[p.handle], ch = charts[p.style];
-  if (!ov || !sh || !ch || isHoodie(p) || ov.front?.zip) continue;
+  if (!ov || !sh || !ch || isHoodie(p) || ov.front?.zip || ov.front?.bodyFactor) continue;
   const ks = [];
   for (const s of p.sizes) { const c = ch.sizes[s]; const m = sh.views.front; if (!c?.halfChestCm || !c.bodyLengthCm || !m?.bodyR) continue; ks.push(((m.hemY - m.topY) / c.bodyLengthCm) / ((m.bodyR - m.bodyL + 1) / c.halfChestCm)); }
   if (ks.length) kOwn[p.handle] = ks.sort((a, b) => a - b)[Math.floor(ks.length / 2)];

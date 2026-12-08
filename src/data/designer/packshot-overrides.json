@@ -23,6 +23,7 @@
   "brooker": { "front": { "originY": 197, "zip": 14, "exclY": 900, "bodyFactor": 0.62 }, "back": { "originY": 148, "bodyFactor": 0.62 } },
   "changer-2-0": { "front": { "originY": 190 }, "back": { "originY": 112, "bodyFrom": "front" } },
   "roller": { "front": { "originY": 218 }, "back": { "originY": 146 } },
+  "stella-alma": { "front": { "originY": 236, "bodyFactor": 0.673 }, "back": { "originY": 150, "bodyFrom": "front" } },
   "baby-creator": { "front": { "originY": 268 }, "back": { "originY": 158 } },
   "classic-t": { "front": { "originY": 141 } },
   "classic-t-kinder": { "front": { "originY": 178 } },

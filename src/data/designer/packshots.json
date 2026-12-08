@@ -941,6 +941,40 @@
    }
   }
  },
+ "stella-alma": {
+  "style": "STSW212",
+  "handle": "stella-alma",
+  "views": {
+   "front": {
+    "image": "/img/products/stella-alma-black-flat.webp",
+    "topBodyW": 510,
+    "w": 720,
+    "h": 900,
+    "centerX": 360.0,
+    "topY": 132,
+    "hemY": 711,
+    "bboxTop": 117,
+    "bboxBottom": 782,
+    "bodyY": 583,
+    "bodyL": 143,
+    "bodyR": 577
+   },
+   "back": {
+    "image": "/img/products/stella-alma-black-flat-back.webp",
+    "topBodyW": 382,
+    "w": 720,
+    "h": 900,
+    "centerX": 359.5,
+    "topY": 133,
+    "hemY": 705,
+    "bboxTop": 120,
+    "bboxBottom": 778,
+    "bodyY": 590,
+    "bodyL": 33,
+    "bodyR": 686
+   }
+  }
+ },
  "sweatpants-select": {
   "style": "ST5650",
   "handle": "sweatpants-select",
