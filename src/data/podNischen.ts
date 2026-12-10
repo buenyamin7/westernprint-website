@@ -9,11 +9,16 @@
 //   Textil-EK (Referenzfarbe Schwarz, sonst Median) + 7,00 € erste Druckseite + 5,00 € zweite Seite (vorne UND hinten)
 //   + 3,00 € Nacken oder Ärmel. Kein Textilaufschlag. Größen ab 3XL und melierte Farben können mehr kosten,
 //   der genaue Preis steht im Designer der App.
+// 10.12.2026: alle Werte gegen den aktuellen EK der App geprüft (stst_variants / stedman_variants / tb_variants."priceEur",
+//   Skript ~/dev/westernprint-pod/scripts/tmp/2026-12-10-nischen-preise-pruefen.ts). Korrigiert: Mini Changer 2.0 (STSK181)
+//   und Creator 2.0 Long Sleeve (STTU199). Beide stehen nicht im Hand-Katalog der App, ihr EK kam am 23.10. aus der DB,
+//   und beide alten Werte lagen genau 25 % unter dem heutigen EK (9,56 × 0,75 bzw. 5,78 × 0,75). Die App rechnet jede Farbe eines Produkts mit dem
+//   Referenz-EK (Schwarz, sonst Median), deshalb gilt der „ab“-Preis auch für günstigere Farben wie Weiß.
 // Versand wie /print-on-demand: DE 5,00 €, AT 7,00 €, EU 7,50 €, CH 9,00 € netto pro Bestellung, +1,50 € je volle 3 Artikel.
 // Kindergrößen immer mit Alter (Regel des Inhabers vom 23.10.2026).
 
 export const ZEIGE_PREISE = true;
-export const PREIS_STAND = '23.10.2026';
+export const PREIS_STAND = '10.12.2026';
 
 export type PodProdukt = {
   name: string;
@@ -29,10 +34,10 @@ export type PodProdukt = {
 // gsm = Grammatur laut Herstellerangabe (Build Your Brand: Feld composition im TB-Katalog der POD-App).
 export const podProdukte = {
   changer: { name: 'Changer 2.0', marke: 'Stanley/Stella', art: 'Sweatshirt, Bio-Baumwolle', groessen: 'XXS bis 4XL', einSeite: 19.86, zweiSeiten: 24.86, bild: '/img/products/changer-2-0-natural-raw.jpg' },
-  miniChanger: { name: 'Mini Changer 2.0', marke: 'Stanley/Stella', art: 'Kinder-Sweatshirt, Bio-Baumwolle', groessen: '3–4 bis 12–13 Jahre (98/104 bis 152/158)', einSeite: 14.17, zweiSeiten: 19.17, bild: '/img/products/mini-changer-2-0-eco-heather.jpg' },
+  miniChanger: { name: 'Mini Changer 2.0', marke: 'Stanley/Stella', art: 'Kinder-Sweatshirt, Bio-Baumwolle', groessen: '3–4 bis 12–13 Jahre (98/104 bis 152/158)', einSeite: 16.56, zweiSeiten: 21.56, bild: '/img/products/mini-changer-2-0-eco-heather.jpg' },
   babyChanger: { name: 'Baby Changer', marke: 'Stanley/Stella', art: 'Baby-Sweatshirt, Bio-Baumwolle', groessen: '6–12 bis 24–36 Monate', einSeite: 14.14, zweiSeiten: 19.14, bild: '/img/products/baby-changer-natural-raw.jpg' },
   creator: { name: 'Creator 2.0', marke: 'Stanley/Stella', art: 'T-Shirt, Bio-Baumwolle', groessen: 'XXS bis 5XL', einSeite: 11.15, zweiSeiten: 16.15, bild: '/img/products/creator-2-0-white.jpg' },
-  creatorLs: { name: 'Creator 2.0 Long Sleeve', marke: 'Stanley/Stella', art: 'Langarmshirt, Bio-Baumwolle', groessen: 'XXS bis 5XL', einSeite: 11.34, zweiSeiten: 16.34 },
+  creatorLs: { name: 'Creator 2.0 Long Sleeve', marke: 'Stanley/Stella', art: 'Langarmshirt, Bio-Baumwolle', groessen: 'XXS bis 5XL', einSeite: 12.78, zweiSeiten: 17.78 },
   miniCreator: { name: 'Mini Creator 2.0', marke: 'Stanley/Stella', art: 'Kinder-T-Shirt, Bio-Baumwolle', groessen: '3–4 bis 12–13 Jahre (98/104 bis 152/158)', einSeite: 10.05, zweiSeiten: 15.05, bild: '/img/products/mini-creator-2-0-heather-grey.jpg' },
   babyCreator: { name: 'Baby Creator', marke: 'Stanley/Stella', art: 'Baby-T-Shirt, Bio-Baumwolle', groessen: '0–6 bis 24–36 Monate', einSeite: 9.94, zweiSeiten: 14.94, bild: '/img/products/baby-creator-white.jpg' },
   babyBody: { name: 'Baby Body', marke: 'Stanley/Stella', art: 'Baby-Body, Bio-Baumwolle', groessen: '0–3 bis 18–24 Monate', einSeite: 10.99, zweiSeiten: 15.99, bild: '/img/products/baby-body-white.jpg' },
@@ -119,7 +124,7 @@ export const nischen: PodNische[] = [
     ],
     faqs: [
       { q: 'Welche Textilien passen für Familien-Sets?', a: 'Am besten die Changer-Familie von Stanley/Stella: Changer 2.0 für Erwachsene, Mini Changer 2.0 für Kinder von 3–4 bis 12–13 Jahren und Baby Changer für 6–12 bis 24–36 Monate. Für T-Shirts gibt es dasselbe mit Creator 2.0, Mini Creator 2.0 und Baby Creator, dazu den Baby Body ab 0–3 Monaten. Alle aus Bio-Baumwolle, in gemeinsamen Farben.' },
-      { q: 'Was kostet ein Familien-Set in der Produktion?', a: 'Produktionspreis netto mit einem Druck: Changer 2.0 19,86 €, Mini Changer 2.0 14,17 €, Baby Changer 14,14 €, Creator 2.0 11,15 €, Baby Body 10,99 €. Ein Set aus zwei Erwachsenen-Pullis, einem Kinder- und einem Baby-Pulli liegt also bei 68,03 € netto plus 6,50 € Versand innerhalb Deutschlands. Keine Grundgebühr, kein Abo.' },
+      { q: 'Was kostet ein Familien-Set in der Produktion?', a: 'Produktionspreis netto mit einem Druck: Changer 2.0 19,86 €, Mini Changer 2.0 16,56 €, Baby Changer 14,14 €, Creator 2.0 11,15 €, Baby Body 10,99 €. Ein Set aus zwei Erwachsenen-Pullis, einem Kinder- und einem Baby-Pulli liegt also bei 70,42 € netto plus 6,50 € Versand innerhalb Deutschlands. Keine Grundgebühr, kein Abo.' },
       { q: 'Kann jedes Teil einen anderen Namen bekommen?', a: 'Ja. Jedes Teil wird einzeln gedruckt, deshalb kann jedes Teil ein eigenes Motiv oder einen eigenen Namen haben. In der Shopify-App kommen personalisierte Dateien pro Bestellung, zum Beispiel aus Teeinblue, und du gibst sie vor dem Druck frei.' },
       { q: 'Wie werden die Kindergrößen angegeben?', a: 'Mit Alter und Körpergröße: 3–4 Jahre (98/104), 5–6 Jahre (110/116), 7–8 Jahre (122/128), 9–11 Jahre (134/146) und 12–13 Jahre (152/158). Babygrößen in Monaten, beim Body von 0–3 bis 18–24 Monaten, beim Baby Changer von 6–12 bis 24–36 Monaten.' },
       { q: 'Kommen alle Teile einer Bestellung in einem Paket?', a: 'Ja. Eine Bestellung mit mehreren Größen drucken wir zusammen und verschicken sie in einem Paket. Versand innerhalb Deutschlands 5,00 € netto pro Bestellung, je volle 3 Artikel kommen 1,50 € dazu.' },
